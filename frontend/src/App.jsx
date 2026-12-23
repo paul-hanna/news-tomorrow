@@ -14,8 +14,6 @@ import {
 import { useFrame, useThree } from '@react-three/fiber'
 import { EffectComposer, Bloom, ToneMapping, Vignette } from '@react-three/postprocessing'
 import * as THREE from 'three'
-import axios from 'axios'
-import { getApiUrl } from './config'
 import './App.css'
 
 // Add to your imports
@@ -521,7 +519,7 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
               outlineWidth={0.01}
               outlineColor="#000000"
           >
-              BREAKING NEWS
+              NEWS TOMORROW · FICTION
           </Text>
           
           {/* Lower third background for headline - positioned at bottom, behind text but visible */}
@@ -1386,229 +1384,31 @@ function Lobby({ predictions }) {
 
 function App() {
   const [predictions, setPredictions] = useState([])
-  const [urlInput, setUrlInput] = useState('')
-  const [isSubmittingUrl, setIsSubmittingUrl] = useState(false)
-  const [urlError, setUrlError] = useState('')
-  const [showUrlInput, setShowUrlInput] = useState(false)
-  const [isLoading, setIsLoading] = useState(true)
 
   useEffect(() => {
-    fetchPredictions()
-    
-    // Don't auto-generate new predictions - just cycle through existing ones
-    // Predictions are based on yesterday's articles and should be manually populated
-    // Refresh predictions every 60 seconds to show any new ones that were added
-    const interval = setInterval(async () => {
-      await fetchPredictions()
-    }, 60000)
-    
-    return () => clearInterval(interval)
-  }, [])
-
-  // Keyboard shortcut for URL input - press 'u' to open, 'x' to close
-  useEffect(() => {
-    const handleKeyPress = (e) => {
-      // Only trigger if not typing in an input field (except when closing)
-      const isInputFocused = e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA';
-
-      if (e.key.toLowerCase() === 'u' && !isInputFocused && !showUrlInput) {
-        // Exit pointer lock when opening menu
-        if (document.pointerLockElement) {
-          document.exitPointerLock()
-        }
-        setShowUrlInput(true)
-        // Focus the input when opening
-        setTimeout(() => {
-          const input = document.querySelector('.url-input-field')
-          if (input) {
-            input.focus()
-            input.select() // Select any existing text
-          }
-        }, 100)
-      }
-      // Close on 'x' or 'X' (only when menu is open)
-      if ((e.key.toLowerCase() === 'x') && showUrlInput && !isInputFocused) {
-        setShowUrlInput(false)
-        setUrlError('')
-        setUrlInput('')
-        // Re-enter pointer lock when closing menu - click on canvas
-        setTimeout(() => {
-          const canvas = document.querySelector('canvas')
-          if (canvas) {
-            canvas.click() // This will trigger pointer lock via PointerLockControls
-          }
-        }, 100)
-      }
-      // Also close on Escape
-      if (e.key === 'Escape' && showUrlInput) {
-        setShowUrlInput(false)
-        setUrlError('')
-        setUrlInput('')
-        // Re-enter pointer lock when closing menu - click on canvas
-        setTimeout(() => {
-          const canvas = document.querySelector('canvas')
-          if (canvas) {
-            canvas.click() // This will trigger pointer lock via PointerLockControls
-          }
-        }, 100)
-      }
-    }
-
-    window.addEventListener('keydown', handleKeyPress)
-    return () => window.removeEventListener('keydown', handleKeyPress)
-  }, [showUrlInput])
-
-  const fetchPredictions = async () => {
-    try {
-      const response = await axios.get(getApiUrl('api/predictions'))
-      console.log('Predictions fetched:', response.data.length)
-      // Log first prediction to verify image fields
-      if (response.data.length > 0) {
-        console.log('First prediction sample:', {
-          headline: response.data[0].headline,
-          hasImageUrl: !!response.data[0].stockImageUrl,
-          imageUrl: response.data[0].stockImageUrl,
-          hasDescription: !!response.data[0].stockPhotoDescription
+    let active = true
+    const controller = new AbortController()
+    const refresh = async () => {
+      try {
+        const response = await fetch(import.meta.env.BASE_URL + 'predictions.json', {
+          cache: 'no-cache', signal: controller.signal
         })
+        if (!response.ok) throw new Error('Transmission unavailable')
+        const data = await response.json()
+        if (!Array.isArray(data.predictions)) throw new Error('Invalid transmission')
+        if (active) setPredictions(data.predictions.slice(0, 24))
+      } catch (error) {
+        if (error.name !== 'AbortError') console.warn('Could not refresh transmission')
       }
-      
-      // Sort by created_at descending to show newest first, but cycle through all
-      const sorted = response.data.sort((a, b) => {
-        const dateA = new Date(a.created_at || a.createdAt || 0)
-        const dateB = new Date(b.created_at || b.createdAt || 0)
-        return dateB - dateA
-      })
-      
-      setPredictions(sorted)
-      setIsLoading(false)
-      
-      // If we have very few predictions, populate with yesterday's articles
-      if (response.data.length < 10) {
-        console.log(`Only ${response.data.length} predictions found. Populating with yesterday's articles...`)
-        try {
-          await axios.post(getApiUrl('api/populate/yesterday'))
-          // Refresh after population
-          setTimeout(() => fetchPredictions(), 2000)
-        } catch (error) {
-          console.error('Error populating yesterday articles:', error)
-        }
-      }
-    } catch (error) {
-      console.error('Error fetching predictions:', error)
-      setIsLoading(false)
     }
-  }
-
-  const checkForNewNews = async () => {
-    try {
-        const mundaneResponse = await axios.get(getApiUrl('api/mundane'))
-        const { elements, isNew } = mundaneResponse.data
-        
-        if (isNew) {
-            console.log('New news detected! Generating prediction...')
-            await generateNewPrediction(elements)
-        } else {
-            // Only generate if news has actually changed
-            console.log('No new news detected, skipping prediction generation')
-        }
-    } catch (error) {
-        console.error('Error checking for new news:', error)
+    refresh()
+    const interval = setInterval(refresh, 60000)
+    return () => {
+      active = false
+      controller.abort()
+      clearInterval(interval)
     }
-  }
-
-  const generateNewPrediction = async (elements) => {
-    try {
-        if (!elements) {
-            const mundaneResponse = await axios.get(getApiUrl('api/mundane'))
-            // Handle both new format {elements, isNew} and old format (array)
-            elements = mundaneResponse.data.elements || mundaneResponse.data
-        }
-        
-        if (!elements || elements.length === 0) {
-            console.log('No elements available for prediction');
-            return;
-        }
-        
-        console.log('Got mundane elements:', elements);
-        
-        // Try to find an unused headline - shuffle and try each one
-        const shuffled = [...elements].sort(() => 0.5 - Math.random());
-        
-        for (const element of shuffled) {
-            try {
-                const selectedElement = [element];
-                
-                console.log('Attempting prediction for:', element.text);
-                
-                const predictionResponse = await axios.post(getApiUrl('api/predict'), {
-                    elements: selectedElement
-                })
-                
-                console.log('✅ Generated NEW prediction:', predictionResponse.data.headline);
-                
-                // Refresh predictions from database (PostgreSQL is source of truth)
-                await fetchPredictions();
-                return; // Success, exit
-            } catch (error) {
-                // If this headline was already used, try the next one
-                if (error.response?.status === 400 && error.response?.data?.error?.includes('already')) {
-                    console.log('⚠️  Headline already used, trying next...');
-                    continue;
-                } else {
-                    // Some other error, log and break
-                    console.error('Error generating prediction:', error);
-                    break;
-                }
-            }
-        }
-        
-        console.log('⚠️  All available headlines have been used');
-    } catch (error) {
-        console.error('Error generating prediction:', error)
-    }
-}
-
-  const handleUrlSubmit = async (e) => {
-    e.preventDefault()
-    if (!urlInput.trim()) {
-      setUrlError('Please enter a URL')
-      return
-    }
-    
-    setIsSubmittingUrl(true)
-    setUrlError('')
-    
-    try {
-      const response = await axios.post(getApiUrl('api/predict/from-url'), {
-        url: urlInput.trim()
-      })
-      
-      // Refresh predictions from database (PostgreSQL is source of truth)
-      await fetchPredictions()
-      
-      // Clear input and hide form
-      setUrlInput('')
-      setShowUrlInput(false)
-      
-      // Re-enter pointer lock after successful submission - click on canvas
-      setTimeout(() => {
-        const canvas = document.querySelector('canvas')
-        if (canvas) {
-          canvas.click() // This will trigger pointer lock via PointerLockControls
-        }
-      }, 100)
-      
-      console.log('✅ Prediction generated from URL and saved to database:', response.data.headline)
-    } catch (error) {
-      console.error('Error generating prediction from URL:', error)
-      setUrlError(
-        error.response?.data?.error || 
-        'Failed to generate prediction. Please check the URL and try again.'
-      )
-    } finally {
-      setIsSubmittingUrl(false)
-    }
-  }
+  }, [])
 
   // Audio element for background music
   const audioRef = useRef(null)
@@ -1633,63 +1433,10 @@ function App() {
       {/* Background Music */}
       <audio
         ref={audioRef}
-        src="/news-tomorrow/muzak.mp3"
+        src={import.meta.env.BASE_URL + 'muzak.mp3'}
         preload="auto"
         loop
       />
-      
-      {/* URL Input UI */}
-      {showUrlInput && (
-        <div className="url-input-overlay">
-          <div className="url-input-container">
-            <button 
-              className="close-button"
-              onClick={() => {
-                setShowUrlInput(false)
-                setUrlError('')
-                setUrlInput('')
-                // Re-enter pointer lock when closing menu - click on canvas
-                setTimeout(() => {
-                  const canvas = document.querySelector('canvas')
-                  if (canvas) {
-                    canvas.click() // This will trigger pointer lock via PointerLockControls
-                  }
-                }, 100)
-              }}
-              title="Press X to close"
-            >
-              ×
-            </button>
-            <h2>Generate Prediction from Article URL</h2>
-            <p className="url-input-description">
-              Paste a news article URL to generate a tragic prediction headline
-            </p>
-            <form onSubmit={handleUrlSubmit}>
-              <input
-                type="url"
-                value={urlInput}
-                onChange={(e) => {
-                  setUrlInput(e.target.value)
-                  setUrlError('')
-                }}
-                placeholder="https://example.com/article"
-                className="url-input-field"
-                disabled={isSubmittingUrl}
-              />
-              {urlError && (
-                <div className="url-error">{urlError}</div>
-              )}
-              <button 
-                type="submit" 
-                className="url-submit-button"
-                disabled={isSubmittingUrl || !urlInput.trim()}
-              >
-                {isSubmittingUrl ? 'Generating...' : 'Generate Prediction'}
-              </button>
-            </form>
-          </div>
-        </div>
-      )}
       
       <Canvas
         camera={{ 

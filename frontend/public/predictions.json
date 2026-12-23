@@ -1259,5 +1259,6 @@
       "predicted_date": "2025-12-01"
     }
   ],
-  "lastFullRefreshAt": "2026-12-23T15:16:52.746260+00:00"
+  "lastFullRefreshAt": "2026-12-23T15:16:52.746260+00:00",
+  "oneTimeRefreshCount": 24
 }

@@ -1,5 +1,5 @@
 // frontend/src/App.jsx
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useMemo } from 'react'
 import { Canvas } from '@react-three/fiber'
 import { 
   Box, 
@@ -9,7 +9,8 @@ import {
   Sphere,
   Cylinder,
   Environment,
-  ContactShadows
+  ContactShadows,
+  useGLTF
 } from '@react-three/drei'
 import { useFrame, useThree } from '@react-three/fiber'
 import { EffectComposer, Bloom, ToneMapping, Vignette } from '@react-three/postprocessing'
@@ -98,301 +99,52 @@ function Player() {
   return null
 }
 
-// Realistic Fish Component with detailed geometry
+// The original CC0 mackerel is dressed in a fitted silk tie and baked upright.
+const FISH_URL = import.meta.env.BASE_URL + 'models/mackerel-tie.glb'
+useGLTF.preload(FISH_URL)
+const TIE_COLORS = ['#641c32', '#283951', '#36383b', '#4a413b', '#2d514e']
+
 function StandingFish({ position, rotation = [0, 0, 0], scale = 1 }) {
   const meshRef = useRef()
-  const time = useRef(Math.random() * 1000)
-  
-  // Create realistic fish texture programmatically
-  const fishBodyMaterial = useRef()
-  const fishHeadMaterial = useRef()
-  
-  useFrame((state, delta) => {
-    time.current += delta
-    // Subtle swaying animation
-    if (meshRef.current) {
-      meshRef.current.rotation.z = Math.sin(time.current * 0.5) * 0.02
-      meshRef.current.position.y = position[1] + Math.sin(time.current * 0.3) * 0.02
-    }
-    
-    // Animate texture offset for scale shimmer effect
-    if (fishBodyMaterial.current) {
-      fishBodyMaterial.current.emissiveIntensity = 0.1 + Math.sin(time.current * 2) * 0.05
-    }
+  const phase = useRef(Math.random() * Math.PI * 2)
+  const { scene } = useGLTF(FISH_URL)
+  const colorIndex = Math.abs(Math.round(position[0] * 13 + position[2] * 7)) % TIE_COLORS.length
+  const model = useMemo(() => {
+    const copy = scene.clone(true)
+    let tieMaterial
+    copy.traverse((object) => {
+      if (!object.isMesh) return
+      object.castShadow = true
+      object.receiveShadow = true
+      if (object.material?.name === 'Corporate silk necktie') {
+        if (!tieMaterial) {
+          tieMaterial = object.material.clone()
+          tieMaterial.color.set(TIE_COLORS[colorIndex])
+        }
+        object.material = tieMaterial
+      }
+    })
+    return copy
+  }, [scene, colorIndex])
+
+  useEffect(() => () => {
+    const materials = new Set()
+    model.traverse((object) => {
+      if (object.isMesh && object.material?.name === 'Corporate silk necktie') materials.add(object.material)
+    })
+    materials.forEach(material => material.dispose())
+  }, [model])
+
+  useFrame(({ clock }) => {
+    if (!meshRef.current) return
+    const time = clock.elapsedTime + phase.current
+    meshRef.current.rotation.z = Math.sin(time * 0.5) * 0.02
+    meshRef.current.position.y = position[1] + Math.sin(time * 0.3) * 0.02
   })
-  
-  // Fish color variations (realistic fish colors)
-  const fishColors = [
-    { body: '#4a6fa5', head: '#3d5a8f', fin: '#5a7fb8', eye: '#ffd700' }, // Blue
-    { body: '#6b8e23', head: '#556b2f', fin: '#7ba05b', eye: '#ffd700' }, // Green
-    { body: '#8b7355', head: '#6b5742', fin: '#9b8565', eye: '#ffd700' }, // Brown
-    { body: '#708090', head: '#5a6670', fin: '#7a8a9a', eye: '#ffd700' }, // Gray
-  ]
-  const colorSet = fishColors[Math.floor(Math.random() * fishColors.length)]
-  
+
   return (
-    <group ref={meshRef} position={position} rotation={rotation}>
-      {/* Main Fish Body - More detailed ellipsoid with better proportions */}
-      <Sphere 
-        args={[0.4 * scale, 32, 32]} 
-        position={[0, 1.2 * scale, 0]} 
-        scale={[0.55, 1.6, 0.35]}
-        castShadow
-        receiveShadow
-      >
-        <meshPhysicalMaterial 
-          ref={fishBodyMaterial}
-          color={colorSet.body}
-          metalness={0.1}
-          roughness={0.3}
-          clearcoat={0.8}
-          clearcoatRoughness={0.2}
-          envMapIntensity={1.2}
-          emissive={colorSet.body}
-          emissiveIntensity={0.1}
-          transmission={0.05}
-          thickness={0.1}
-        />
-      </Sphere>
-      
-      {/* Fish Head - More defined with better shape */}
-      <Sphere 
-        args={[0.32 * scale, 32, 32]} 
-        position={[0, 1.95 * scale, 0]} 
-        scale={[0.75, 0.85, 0.55]}
-        castShadow
-      >
-        <meshPhysicalMaterial 
-          ref={fishHeadMaterial}
-          color={colorSet.head}
-          metalness={0.1}
-          roughness={0.3}
-          clearcoat={0.8}
-          clearcoatRoughness={0.2}
-          envMapIntensity={1.2}
-          emissive={colorSet.head}
-          emissiveIntensity={0.08}
-          transmission={0.05}
-        />
-      </Sphere>
-      
-      {/* Realistic Eyes - Larger, more detailed */}
-      {/* Left Eye */}
-      <group position={[0.18 * scale, 1.98 * scale, 0.15 * scale]}>
-        <Sphere args={[0.1 * scale, 16, 16]}>
-          <meshStandardMaterial color="#ffffff" roughness={0.1} metalness={0.0} />
-        </Sphere>
-        <Sphere args={[0.07 * scale, 16, 16]} position={[0, 0, 0.03 * scale]}>
-          <meshStandardMaterial color={colorSet.eye} roughness={0.2} metalness={0.3} />
-        </Sphere>
-        <Sphere args={[0.04 * scale, 16, 16]} position={[0, 0, 0.05 * scale]}>
-          <meshStandardMaterial color="#000000" roughness={0.0} />
-        </Sphere>
-        {/* Eye highlight */}
-        <Sphere args={[0.015 * scale, 8, 8]} position={[0.02 * scale, 0.02 * scale, 0.06 * scale]}>
-          <meshStandardMaterial color="#ffffff" roughness={0.0} />
-        </Sphere>
-      </group>
-      
-      {/* Right Eye */}
-      <group position={[-0.18 * scale, 1.98 * scale, 0.15 * scale]}>
-        <Sphere args={[0.1 * scale, 16, 16]}>
-          <meshStandardMaterial color="#ffffff" roughness={0.1} metalness={0.0} />
-        </Sphere>
-        <Sphere args={[0.07 * scale, 16, 16]} position={[0, 0, 0.03 * scale]}>
-          <meshStandardMaterial color={colorSet.eye} roughness={0.2} metalness={0.3} />
-        </Sphere>
-        <Sphere args={[0.04 * scale, 16, 16]} position={[0, 0, 0.05 * scale]}>
-          <meshStandardMaterial color="#000000" roughness={0.0} />
-        </Sphere>
-        {/* Eye highlight */}
-        <Sphere args={[0.015 * scale, 8, 8]} position={[-0.02 * scale, 0.02 * scale, 0.06 * scale]}>
-          <meshStandardMaterial color="#ffffff" roughness={0.0} />
-        </Sphere>
-      </group>
-      
-      {/* Mouth - Small opening */}
-      <Box 
-        args={[0.15 * scale, 0.05 * scale, 0.08 * scale]} 
-        position={[0, 1.75 * scale, 0.25 * scale]}
-        rotation={[0.2, 0, 0]}
-      >
-        <meshStandardMaterial color="#2a2a2a" roughness={0.8} />
-      </Box>
-      
-      {/* Dorsal Fin (top fin) - More realistic shape */}
-      <Box 
-        args={[0.08 * scale, 0.5 * scale, 0.3 * scale]} 
-        position={[0, 1.6 * scale, 0.1 * scale]}
-        rotation={[0, 0, 0]}
-        castShadow
-      >
-        <meshPhysicalMaterial 
-          color={colorSet.fin}
-          metalness={0.05}
-          roughness={0.4}
-          clearcoat={0.6}
-          envMapIntensity={0.8}
-          transparent
-          opacity={0.85}
-        />
-      </Box>
-      
-      {/* Tail Fin (touching ground) - More realistic forked tail */}
-      <group position={[0, 0.3 * scale, 0]}>
-        {/* Left side of tail */}
-        <Box 
-          args={[0.06 * scale, 0.7 * scale, 0.15 * scale]} 
-          position={[-0.15 * scale, 0, 0]}
-          rotation={[0, 0, -0.3]}
-          castShadow
-        >
-          <meshPhysicalMaterial 
-            color={colorSet.fin}
-            metalness={0.05}
-            roughness={0.4}
-            clearcoat={0.6}
-            envMapIntensity={0.8}
-            transparent
-            opacity={0.85}
-          />
-        </Box>
-        {/* Right side of tail */}
-        <Box 
-          args={[0.06 * scale, 0.7 * scale, 0.15 * scale]} 
-          position={[0.15 * scale, 0, 0]}
-          rotation={[0, 0, 0.3]}
-          castShadow
-        >
-          <meshPhysicalMaterial 
-            color={colorSet.fin}
-            metalness={0.05}
-            roughness={0.4}
-            clearcoat={0.6}
-            envMapIntensity={0.8}
-            transparent
-            opacity={0.85}
-          />
-        </Box>
-      </group>
-      
-      {/* Pectoral Fins (side fins) - More realistic shape */}
-      <Box 
-        args={[0.3 * scale, 0.03 * scale, 0.2 * scale]} 
-        position={[0.25 * scale, 1.15 * scale, 0]} 
-        rotation={[0, -0.4, -0.5]}
-        castShadow
-      >
-        <meshPhysicalMaterial 
-          color={colorSet.fin}
-          metalness={0.05}
-          roughness={0.4}
-          clearcoat={0.6}
-          envMapIntensity={0.8}
-          transparent
-          opacity={0.85}
-        />
-      </Box>
-      <Box 
-        args={[0.3 * scale, 0.03 * scale, 0.2 * scale]} 
-        position={[-0.25 * scale, 1.15 * scale, 0]} 
-        rotation={[0, 0.4, 0.5]}
-        castShadow
-      >
-        <meshPhysicalMaterial 
-          color={colorSet.fin}
-          metalness={0.05}
-          roughness={0.4}
-          clearcoat={0.6}
-          envMapIntensity={0.8}
-          transparent
-          opacity={0.85}
-        />
-      </Box>
-      
-      {/* Pelvic Fins (bottom fins) */}
-      <Box 
-        args={[0.2 * scale, 0.03 * scale, 0.15 * scale]} 
-        position={[0.12 * scale, 0.8 * scale, 0]} 
-        rotation={[0, -0.2, 0.3]}
-        castShadow
-      >
-        <meshPhysicalMaterial 
-          color={colorSet.fin}
-          metalness={0.05}
-          roughness={0.4}
-          clearcoat={0.6}
-          envMapIntensity={0.8}
-          transparent
-          opacity={0.85}
-        />
-      </Box>
-      <Box 
-        args={[0.2 * scale, 0.03 * scale, 0.15 * scale]} 
-        position={[-0.12 * scale, 0.8 * scale, 0]} 
-        rotation={[0, 0.2, -0.3]}
-        castShadow
-      >
-        <meshPhysicalMaterial 
-          color={colorSet.fin}
-          metalness={0.05}
-          roughness={0.4}
-          clearcoat={0.6}
-          envMapIntensity={0.8}
-          transparent
-          opacity={0.85}
-        />
-      </Box>
-      
-      {/* Scale detail - Small bumps for texture */}
-      {Array.from({ length: 8 }).map((_, i) => {
-        const angle = (i / 8) * Math.PI * 2
-        const radius = 0.35 * scale
-        const y = 1.0 + (i % 3) * 0.3
-        return (
-          <Sphere 
-            key={`scale-${i}`}
-            args={[0.02 * scale, 8, 8]} 
-            position={[
-              Math.cos(angle) * radius,
-              y * scale,
-              Math.sin(angle) * radius * 0.6
-            ]}
-          >
-            <meshStandardMaterial 
-              color={colorSet.body}
-              metalness={0.2}
-              roughness={0.3}
-              envMapIntensity={1.5}
-            />
-          </Sphere>
-        )
-      })}
-      
-      {/* Business Tie - Professional touch */}
-      <Box 
-        args={[0.06 * scale, 0.5 * scale, 0.02 * scale]} 
-        position={[0, 1.0 * scale, 0.22 * scale]}
-        castShadow
-      >
-        <meshStandardMaterial 
-          color="#cc0000" 
-          roughness={0.3}
-          metalness={0.1}
-        />
-      </Box>
-      <Box 
-        args={[0.1 * scale, 0.06 * scale, 0.02 * scale]} 
-        position={[0, 1.25 * scale, 0.22 * scale]}
-        rotation={[0, 0, 0.1]}
-        castShadow
-      >
-        <meshStandardMaterial 
-          color="#cc0000" 
-          roughness={0.3}
-          metalness={0.1}
-        />
-      </Box>
+    <group ref={meshRef} position={position} rotation={rotation} scale={scale}>
+      <primitive object={model} />
     </group>
   )
 }
@@ -519,7 +271,7 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
               outlineWidth={0.01}
               outlineColor="#000000"
           >
-              NEWS TOMORROW · FICTION
+              BREAKING NEWS
           </Text>
           
           {/* Lower third background for headline - positioned at bottom, behind text but visible */}

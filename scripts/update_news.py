@@ -100,10 +100,10 @@ def generate(articles, key):
     payload = {
         'model': MODEL, 'max_tokens': 4200 if len(articles) > LIMIT else 1100, 'temperature': 0.8,
         'system': ('You write the headlines for News Tomorrow, an art installation that imagines tomorrow as the nightmare latent in today. '
-                   'For EACH supplied current news article, independently transform its factual premise into a catastrophic event occurring tomorrow. Every single headline must announce a catastrophe. '
-                   'Follow the specific factual situation, sector, location, and causal premise in the source; do not invent unrelated stories. '
+                   'For EACH supplied current news article, independently transform its factual premise into a catastrophic event occurring tomorrow. Every single headline must explicitly announce a catastrophe that has resulted in physical injury or death; catastrophic social or economic consequences alone are not sufficient. '
+                   'Follow the specific factual situation, sector, location, and causal premise in the source; do not invent unrelated stories. Preserve relevant proper names exactly as supplied: name the actual company, studio, city, institution, product, or other named entity rather than replacing it with a generic descriptor. If the article names a specific Hollywood studio, use its name, not “major Hollywood studio.” Do not fabricate death, injury, or misconduct of identifiable real people. '
                    'Take the premise to its terrible extreme without a plausibility ceiling: a cascading infrastructure failure, devastating natural or technological disaster, '
-                   'environmental collapse, widespread destruction, loss of life, or irreversible societal breakdown, as appropriate to the premise. '
+                   'environmental collapse or widespread destruction, as appropriate to the premise; in every case the headline must state that people were injured or killed. '
                    'Ordinary setbacks, scandals, shortages, disputes, amusing misfortunes and vague warnings are insufficient. The catastrophe itself must have already occurred in the headline. '
                    'No satire, punchlines, whimsical corporate absurdity, rhetorical commentary, or meta commentary. '
                    'Write concise declarative breaking-news headlines as if the imagined outcome has occurred tomorrow. '

@@ -1,0 +1,4 @@
+Mackerel, swimming — original model by Innerscene, CC0-1.0.
+Source: https://www.innerscene.com/tools/library/3d-parts/mackerel-swimming-14c94a42
+Original model supplied by Paul Hanna.
+Adaptation: rotated upright, normalized to lobby scale, and fitted with a modeled necktie.

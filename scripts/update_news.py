@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import sys
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
@@ -128,6 +129,9 @@ def save(data):
 
 def main():
     data = json.loads(DATA.read_text())
+    if os.environ.get('NEWS_BOOTSTRAP_ONLY') == 'true' and data.get('updatedAt'):
+        print('Bulletin already initialized; scheduled refreshes only.')
+        return
     now = dt.datetime.now(dt.timezone.utc)
     slot = now.strftime('%Y-%m-%d') + ':' + str(now.hour // 6)
     if data.get('lastAttemptSlot') == slot:
@@ -147,7 +151,8 @@ def main():
     try:
         headlines = generate(selected, key)
     except Exception as exc:
-        print('Claude generation failed (' + type(exc).__name__ + '); retaining the last bulletin.')
+        detail = f'HTTP {exc.code}' if isinstance(exc, urllib.error.HTTPError) else type(exc).__name__
+        print('Claude generation failed (' + detail + '); retaining the last bulletin.')
         return
     tomorrow = (now.astimezone(TZ).date() + dt.timedelta(days=1)).isoformat()
     records = []

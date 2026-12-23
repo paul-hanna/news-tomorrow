@@ -225,3 +225,40 @@ body {
   font-family: inherit;
   line-height: 1.5;
 }
+/* Pointer gestures should navigate the environment, not pan the page. */
+.app {
+  height: 100dvh;
+  overscroll-behavior: none;
+  touch-action: none;
+}
+.app canvas {
+  touch-action: none;
+}
+.touch-movement {
+  display: none;
+  position: absolute;
+  left: max(22px, env(safe-area-inset-left));
+  bottom: max(24px, env(safe-area-inset-bottom));
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.36);
+  background: rgba(0,0,0,.2);
+  z-index: 10;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.touch-movement-knob {
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(255,255,255,.7);
+  border-radius: 50%;
+  background: rgba(255,255,255,.3);
+  pointer-events: none;
+}
+@media (any-pointer: coarse) {
+  .touch-movement { display: flex; }
+}

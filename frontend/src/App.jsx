@@ -5,7 +5,6 @@ import {
   Box, 
   Plane, 
   Text, 
-  PointerLockControls,
   Sphere,
   Cylinder,
   Environment,
@@ -32,82 +31,134 @@ function StockImage({ url, position, scale = 1 }) {
     )
 }
 
-// First Person Controller Component (keep as is)
-function Player() {
-  const { camera } = useThree()
-  const moveSpeed = 0.1
-  const keys = useRef({
-    w: false,
-    a: false,
-    s: false,
-    d: false
-  })
+// Desktop pointer lock when available; drag/swipe look is always available.
+function Player({ movement }) {
+  const { camera, gl } = useThree()
+  const keys = useRef(new Set())
+  const angles = useRef({ yaw: camera.rotation.y, pitch: camera.rotation.x })
 
   useEffect(() => {
-    const handleKeyDown = (e) => {
-      const key = e.key.toLowerCase()
-      if (keys.current.hasOwnProperty(key)) {
-        keys.current[key] = true
+    const canvas = gl.domElement
+    const keyMap = new Set(['w', 'a', 's', 'd', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright'])
+    let drag = null
+    const look = (dx, dy, sensitivity) => {
+      const state = angles.current
+      state.yaw -= dx * sensitivity
+      state.pitch = THREE.MathUtils.clamp(state.pitch - dy * sensitivity, -Math.PI / 2 + .03, Math.PI / 2 - .03)
+      camera.rotation.set(state.pitch, state.yaw, 0, 'YXZ')
+    }
+    const down = e => {
+      if (keyMap.has(e.key.toLowerCase())) {
+        e.preventDefault()
+        keys.current.add(e.key.toLowerCase())
       }
     }
-
-    const handleKeyUp = (e) => {
-      const key = e.key.toLowerCase()
-      if (keys.current.hasOwnProperty(key)) {
-        keys.current[key] = false
+    const up = e => keys.current.delete(e.key.toLowerCase())
+    const reset = () => { keys.current.clear(); drag = null; movement.current = { x: 0, y: 0 } }
+    const onPointerDown = e => {
+      if (document.pointerLockElement === canvas || drag || (e.pointerType === 'mouse' && e.button !== 0)) return
+      drag = { id: e.pointerId, x: e.clientX, y: e.clientY, distance: 0, type: e.pointerType }
+      try { canvas.setPointerCapture(e.pointerId) } catch { /* capture not supported */ }
+    }
+    const onPointerMove = e => {
+      if (!drag || drag.id !== e.pointerId || document.pointerLockElement === canvas) return
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y
+      drag.x = e.clientX; drag.y = e.clientY
+      drag.distance += Math.hypot(dx, dy)
+      look(dx, dy, drag.type === 'touch' ? .004 : .003)
+    }
+    const endPointer = e => {
+      if (!drag || drag.id !== e.pointerId) return
+      const click = e.type === 'pointerup' && drag.type === 'mouse' && drag.distance < 5
+      drag = null
+      if (click && canvas.requestPointerLock && document.pointerLockElement !== canvas) {
+        try {
+          const result = canvas.requestPointerLock()
+          result?.catch?.(() => {}) // embedded browsers may deny it; drag still works
+        } catch { /* drag remains available */ }
       }
     }
-
-    window.addEventListener('keydown', handleKeyDown)
-    window.addEventListener('keyup', handleKeyUp)
-
+    const lockedLook = e => {
+      if (document.pointerLockElement === canvas) look(e.movementX, e.movementY, .002)
+    }
+    window.addEventListener('keydown', down)
+    window.addEventListener('keyup', up)
+    window.addEventListener('blur', reset)
+    document.addEventListener('mousemove', lockedLook)
+    canvas.addEventListener('pointerdown', onPointerDown)
+    canvas.addEventListener('pointermove', onPointerMove)
+    canvas.addEventListener('pointerup', endPointer)
+    canvas.addEventListener('pointercancel', endPointer)
+    canvas.addEventListener('lostpointercapture', endPointer)
     return () => {
-      window.removeEventListener('keydown', handleKeyDown)
-      window.removeEventListener('keyup', handleKeyUp)
+      window.removeEventListener('keydown', down)
+      window.removeEventListener('keyup', up)
+      window.removeEventListener('blur', reset)
+      document.removeEventListener('mousemove', lockedLook)
+      canvas.removeEventListener('pointerdown', onPointerDown)
+      canvas.removeEventListener('pointermove', onPointerMove)
+      canvas.removeEventListener('pointerup', endPointer)
+      canvas.removeEventListener('pointercancel', endPointer)
+      canvas.removeEventListener('lostpointercapture', endPointer)
+      if (document.pointerLockElement === canvas) document.exitPointerLock?.()
     }
-  }, [])
+  }, [camera, gl, movement])
 
-  useFrame(() => {
-    const direction = new THREE.Vector3()
-    const frontVector = new THREE.Vector3(0, 0, Number(keys.current.s) - Number(keys.current.w))
-    const sideVector = new THREE.Vector3(Number(keys.current.a) - Number(keys.current.d), 0, 0)
-    
-    direction
-      .subVectors(frontVector, sideVector)
-      .normalize()
-      .multiplyScalar(moveSpeed)
-      .applyQuaternion(camera.quaternion)
-    
-    camera.position.add(direction)
-    
-    // Boundary limits - keep player inside lobby (with some margin)
-    const boundaryMargin = 0.5
-    const minX = -19 + boundaryMargin
-    const maxX = 19 - boundaryMargin
-    const minZ = -29 + boundaryMargin
-    const maxZ = 14 - boundaryMargin
-    
-    // Clamp position to boundaries
-    if (camera.position.x < minX) camera.position.x = minX
-    if (camera.position.x > maxX) camera.position.x = maxX
-    if (camera.position.z < minZ) camera.position.z = minZ
-    if (camera.position.z > maxZ) camera.position.z = maxZ
-    
-    camera.position.y = 1.7 // Eye height
+  useFrame((_, delta) => {
+    const k = keys.current
+    const x = Number(k.has('d') || k.has('arrowright')) - Number(k.has('a') || k.has('arrowleft')) + movement.current.x
+    const z = Number(k.has('s') || k.has('arrowdown')) - Number(k.has('w') || k.has('arrowup')) + movement.current.y
+    const speed = 6 * Math.min(delta, .05) / Math.max(1, Math.hypot(x, z))
+    const yaw = angles.current.yaw
+    camera.position.x = THREE.MathUtils.clamp(camera.position.x + (x * Math.cos(yaw) + z * Math.sin(yaw)) * speed, -18.5, 18.5)
+    camera.position.z = THREE.MathUtils.clamp(camera.position.z + (-x * Math.sin(yaw) + z * Math.cos(yaw)) * speed, -28.5, 13.5)
+    camera.position.y = 1.7
   })
-
   return null
 }
 
-// The original CC0 mackerel is dressed in a fitted silk tie and baked upright.
-const FISH_URL = import.meta.env.BASE_URL + 'models/mackerel-tie.glb'
-useGLTF.preload(FISH_URL)
+// Touch-only movement pad; use the rest of the canvas to look around.
+function TouchMovement({ movement }) {
+  const pointer = useRef(null)
+  const [knob, setKnob] = useState({ x: 0, y: 0 })
+  const move = e => {
+    if (pointer.current !== e.pointerId) return
+    const rect = e.currentTarget.getBoundingClientRect()
+    const radius = rect.width * .32
+    let x = (e.clientX - rect.left - rect.width / 2) / radius
+    let y = (e.clientY - rect.top - rect.height / 2) / radius
+    const length = Math.max(1, Math.hypot(x, y))
+    x /= length; y /= length
+    movement.current = { x, y }
+    setKnob({ x, y })
+  }
+  const stop = e => {
+    if (pointer.current !== e.pointerId) return
+    pointer.current = null
+    movement.current = { x: 0, y: 0 }
+    setKnob({ x: 0, y: 0 })
+  }
+  return <div className="touch-movement" role="group" aria-label="Drag to move through the lobby"
+    onPointerDown={e => {
+      if (pointer.current !== null) return
+      pointer.current = e.pointerId
+      e.currentTarget.setPointerCapture(e.pointerId)
+      move(e)
+    }}
+    onPointerMove={move} onPointerUp={stop} onPointerCancel={stop} onLostPointerCapture={stop}>
+    <div className="touch-movement-knob" style={{ transform: `translate(${knob.x * 32}px, ${knob.y * 32}px)` }} />
+  </div>
+}
+
+// Three CC0 fish scans, each fitted with its own silk necktie.
+const FISH_URLS = ['ayu', 'mullet', 'goby'].map(species => import.meta.env.BASE_URL + 'models/' + species + '-tie.glb')
+FISH_URLS.forEach(url => useGLTF.preload(url))
 const TIE_COLORS = ['#641c32', '#283951', '#36383b', '#4a413b', '#2d514e']
 
-function StandingFish({ position, rotation = [0, 0, 0], scale = 1 }) {
+function StandingFish({ position, rotation = [0, 0, 0], scale = 1, species = 0 }) {
   const meshRef = useRef()
   const phase = useRef(Math.random() * Math.PI * 2)
-  const { scene } = useGLTF(FISH_URL)
+  const { scene } = useGLTF(FISH_URLS[species])
   const colorIndex = Math.abs(Math.round(position[0] * 13 + position[2] * 7)) % TIE_COLORS.length
   const model = useMemo(() => {
     const copy = scene.clone(true)
@@ -319,7 +370,7 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
 }
 
 // Updated Lobby with Fish and Windows
-function Lobby({ predictions }) {
+function Lobby({ predictions, movement }) {
   return (
     <>
       {/* External World - ADD THIS */}
@@ -689,37 +740,37 @@ function Lobby({ predictions }) {
       
       {/* Standing Fish throughout lobby - some looking at screens */}
       {/* Fish in front of door */}
-      <StandingFish position={[0, 0, 12]} rotation={[0, Math.PI, 0]} scale={1.0} />
+      <StandingFish species={0} position={[0, 0, 12]} rotation={[0, Math.PI, 0]} scale={1.0} />
       
       {/* Fish looking at left wall TVs */}
-      <StandingFish position={[-10, 0, -15]} rotation={[0, Math.PI / 2 + 0.2, 0]} scale={1.0} />
-      <StandingFish position={[-8, 0, -8]} rotation={[0, Math.PI / 2, 0]} scale={0.95} />
-      <StandingFish position={[-11, 0, -22]} rotation={[0, Math.PI / 2 - 0.1, 0]} scale={1.1} />
+      <StandingFish species={1} position={[-10, 0, -15]} rotation={[0, Math.PI / 2 + 0.2, 0]} scale={1.0} />
+      <StandingFish species={2} position={[-8, 0, -8]} rotation={[0, Math.PI / 2, 0]} scale={0.95} />
+      <StandingFish species={0} position={[-11, 0, -22]} rotation={[0, Math.PI / 2 - 0.1, 0]} scale={1.1} />
       
       {/* Fish looking at right wall TVs */}
-      <StandingFish position={[10, 0, -15]} rotation={[0, -Math.PI / 2 - 0.2, 0]} scale={1.0} />
-      <StandingFish position={[8, 0, -8]} rotation={[0, -Math.PI / 2, 0]} scale={0.95} />
-      <StandingFish position={[11, 0, -22]} rotation={[0, -Math.PI / 2 + 0.1, 0]} scale={1.1} />
+      <StandingFish species={1} position={[10, 0, -15]} rotation={[0, -Math.PI / 2 - 0.2, 0]} scale={1.0} />
+      <StandingFish species={2} position={[8, 0, -8]} rotation={[0, -Math.PI / 2, 0]} scale={0.95} />
+      <StandingFish species={0} position={[11, 0, -22]} rotation={[0, -Math.PI / 2 + 0.1, 0]} scale={1.1} />
       
       {/* Fish looking at central screen */}
-      <StandingFish position={[-2, 0, -20]} rotation={[0, Math.PI, 0]} scale={1.05} />
-      <StandingFish position={[2, 0, -20]} rotation={[0, Math.PI, 0]} scale={1.05} />
-      <StandingFish position={[-4, 0, -24]} rotation={[0, Math.PI + 0.1, 0]} scale={0.9} />
-      <StandingFish position={[4, 0, -24]} rotation={[0, Math.PI - 0.1, 0]} scale={0.9} />
+      <StandingFish species={1} position={[-2, 0, -20]} rotation={[0, Math.PI, 0]} scale={1.05} />
+      <StandingFish species={2} position={[2, 0, -20]} rotation={[0, Math.PI, 0]} scale={1.05} />
+      <StandingFish species={0} position={[-4, 0, -24]} rotation={[0, Math.PI + 0.1, 0]} scale={0.9} />
+      <StandingFish species={1} position={[4, 0, -24]} rotation={[0, Math.PI - 0.1, 0]} scale={0.9} />
       
       {/* Additional fish throughout lobby */}
-      <StandingFish position={[-7, 0, 2]} rotation={[0, 0.3, 0]} scale={1.0} />
-      <StandingFish position={[7, 0, 5]} rotation={[0, -0.5, 0]} scale={1.0} />
-      <StandingFish position={[-5, 0, -2]} rotation={[0, 0, 0]} scale={1.1} />
-      <StandingFish position={[5, 0, -5]} rotation={[0, -1.5, 0]} scale={1.2} />
-      <StandingFish position={[-8, 0, -15]} rotation={[0, 0.8, 0]} scale={0.95} />
-      <StandingFish position={[8, 0, -18]} rotation={[0, -0.8, 0]} scale={1.05} />
-      <StandingFish position={[-3, 0, -12]} rotation={[0, 1.5, 0]} scale={0.9} />
-      <StandingFish position={[3, 0, -20]} rotation={[0, -1.2, 0]} scale={1.1} />
-      <StandingFish position={[-6, 0, 8]} rotation={[0, Math.PI - 0.3, 0]} scale={1.0} />
-      <StandingFish position={[6, 0, 8]} rotation={[0, Math.PI + 0.3, 0]} scale={1.0} />
-      <StandingFish position={[-13, 0, -5]} rotation={[0, 1.0, 0]} scale={1.1} />
-      <StandingFish position={[13, 0, -5]} rotation={[0, -1.0, 0]} scale={1.1} />
+      <StandingFish species={2} position={[-7, 0, 2]} rotation={[0, 0.3, 0]} scale={1.0} />
+      <StandingFish species={0} position={[7, 0, 5]} rotation={[0, -0.5, 0]} scale={1.0} />
+      <StandingFish species={1} position={[-5, 0, -2]} rotation={[0, 0, 0]} scale={1.1} />
+      <StandingFish species={2} position={[5, 0, -5]} rotation={[0, -1.5, 0]} scale={1.2} />
+      <StandingFish species={0} position={[-8, 0, -15]} rotation={[0, 0.8, 0]} scale={0.95} />
+      <StandingFish species={1} position={[8, 0, -18]} rotation={[0, -0.8, 0]} scale={1.05} />
+      <StandingFish species={2} position={[-3, 0, -12]} rotation={[0, 1.5, 0]} scale={0.9} />
+      <StandingFish species={0} position={[3, 0, -20]} rotation={[0, -1.2, 0]} scale={1.1} />
+      <StandingFish species={1} position={[-6, 0, 8]} rotation={[0, Math.PI - 0.3, 0]} scale={1.0} />
+      <StandingFish species={2} position={[6, 0, 8]} rotation={[0, Math.PI + 0.3, 0]} scale={1.0} />
+      <StandingFish species={0} position={[-13, 0, -5]} rotation={[0, 1.0, 0]} scale={1.1} />
+      <StandingFish species={1} position={[13, 0, -5]} rotation={[0, -1.0, 0]} scale={1.1} />
       
       {/* Reception desk - in front of central TV, facing scene */}
       <group position={[0, 0, -25]} rotation={[0, Math.PI, 0]}>
@@ -755,7 +806,7 @@ function Lobby({ predictions }) {
       </group>
       
       {/* Fish standing at reception desk, facing scene */}
-      <StandingFish position={[0, 0, -26]} rotation={[0, 0, 0]} scale={1.0} />
+      <StandingFish species={2} position={[0, 0, -26]} rotation={[0, 0, 0]} scale={1.0} />
       
       {/* Door in front wall - decorative, doesn't open */}
       <group position={[0, 0, 14.85]}>
@@ -1125,8 +1176,7 @@ function Lobby({ predictions }) {
         far={10}
       />
       
-      <Player />
-      <PointerLockControls />
+      <Player movement={movement} />
     </>
   )
 }
@@ -1136,6 +1186,8 @@ function Lobby({ predictions }) {
 
 function App() {
   const [predictions, setPredictions] = useState([])
+  const movement = useRef({ x: 0, y: 0 })
+  const touchDevice = window.matchMedia('(any-pointer: coarse)').matches
 
   useEffect(() => {
     let active = true
@@ -1181,7 +1233,7 @@ function App() {
   }, [])
 
   return (
-    <div className="app">
+    <div className="app" onPointerDown={() => { if (audioRef.current?.paused) audioRef.current.play().catch(() => {}) }}>
       {/* Background Music */}
       <audio
         ref={audioRef}
@@ -1191,6 +1243,7 @@ function App() {
       />
       
       <Canvas
+        dpr={touchDevice ? [1, 1.25] : undefined}
         camera={{ 
           fov: 75, 
           position: [0, 1.7, 15]
@@ -1213,7 +1266,7 @@ function App() {
         {/* Environment for realistic reflections - using softer preset */}
         <Environment preset="apartment" />
         
-        <Lobby predictions={predictions} />
+        <Lobby predictions={predictions} movement={movement} />
         
         {/* Post-processing effects - reduced for clarity */}
         <EffectComposer>
@@ -1227,6 +1280,7 @@ function App() {
           <Vignette eskil={false} offset={0.1} darkness={0.3} />
         </EffectComposer>
       </Canvas>
+      <TouchMovement movement={movement} />
     </div>
   )
 }

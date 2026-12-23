@@ -2,3 +2,10 @@ Mackerel, swimming — original model by Innerscene, CC0-1.0.
 Source: https://www.innerscene.com/tools/library/3d-parts/mackerel-swimming-14c94a42
 Original model supplied by Paul Hanna.
 Adaptation: rotated upright, normalized to lobby scale, and fitted with a modeled necktie.
+
+Ayu sweetfish, yellowfin goby, and flathead mullet — ffish.asia / floraZia.com, CC0-1.0.
+Sources (as embedded in the supplied models):
+https://sketchfab.com/3d-models/cc0-ayu-sweetfish-a1439c24456a4619b05ddbff38aee02a
+https://sketchfab.com/3d-models/cc0-yellowfin-goby-a-flavimanus-360a4e45f06a4ea59438c6ae7be36816
+https://sketchfab.com/3d-models/cc0-flathead-mullet-mugil-cephalus-5d24b4f1b10c432693d7848aa82766cc
+Adaptations: upright orientation, fitted ties, web-sized textures and simplified mullet geometry.

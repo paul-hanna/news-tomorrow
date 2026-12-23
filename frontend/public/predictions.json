@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-23T15:20:07.344115+00:00",
-  "lastAttemptSlot": "2026-12-23:2",
+  "updatedAt": "2026-12-23T22:55:58.612366+00:00",
+  "lastAttemptSlot": "2026-12-23:3",
   "predictions": [
+    {
+      "_id": "661113f20123e1a08fa6",
+      "headline": "SNAP Benefit Cuts Trigger Malnutrition Crisis; Thousands Hospitalized Across U.S.",
+      "components": [
+        {
+          "text": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+          "publishedAt": "2026-12-23T22:46:39+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business661113f20123e1a08fa6/800/600",
+      "created_at": "2026-12-23T22:55:58.612366+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "869674d3bdaaff126872",
+      "headline": "Spokane ICE Facility Mistakenly Sealed During Protest; Four Demonstrators Dead",
+      "components": [
+        {
+          "text": "Another Prosecution of ICE Protesters Collapses, This Time in Spokane",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html",
+          "publishedAt": "2026-12-23T22:11:50+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business869674d3bdaaff126872/800/600",
+      "created_at": "2026-12-23T22:55:58.612366+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "3eac68df392b2d248681",
+      "headline": "U.S.-China Trade Truce Collapses; Semiconductor Supply Chain Failure Halts Hospital Equipment Production, Patients Die",
+      "components": [
+        {
+          "text": "U.S. and China Extend Trade Truce to July",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+          "publishedAt": "2026-12-23T22:40:21+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business3eac68df392b2d248681/800/600",
+      "created_at": "2026-12-23T22:55:58.612366+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "e698a8372263c03f62b4",
+      "headline": "SpaceX Starlink Blackout Leaves Ukrainian Air Defense Offline; 47 Killed in Overnight Strikes",
+      "components": [
+        {
+          "text": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T21:48:33+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesse698a8372263c03f62b4/800/600",
+      "created_at": "2026-12-23T22:55:58.612366+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "0c579e3102e1d36ef353",
+      "headline": "Christmas Eve Blizzard and Tornadoes Kill 156; Hundreds Injured Across Central and Southern U.S.",
+      "components": [
+        {
+          "text": "Severe weather sweeps across US on busiest travel day before Christmas",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T22:16:20+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business0c579e3102e1d36ef353/800/600",
+      "created_at": "2026-12-23T22:55:58.612366+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "00055e62575d669457fc",
+      "headline": "Arkansas Bar Exam Scandal Exposes Incompetent Attorneys; Multiple Malpractice Deaths Confirmed",
+      "components": [
+        {
+          "text": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
+          "publishedAt": "2026-12-23T22:22:33+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business00055e62575d669457fc/800/600",
+      "created_at": "2026-12-23T22:55:58.612366+00:00",
+      "predicted_date": "2026-12-24"
+    },
     {
       "_id": "2452184e7b7376d0aac0",
       "headline": "Napa Demolition of Charlie Rossi's Home Triggers Structural Collapse, Killing 3 Nearby Residents",

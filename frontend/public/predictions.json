@@ -1,7 +1,367 @@
 {
-  "updatedAt": "2026-12-23T15:08:44.723242+00:00",
+  "updatedAt": "2026-12-23T15:16:52.746260+00:00",
   "lastAttemptSlot": "2026-12-23:2",
   "predictions": [
+    {
+      "_id": "4f9781d9dd6feda29b82",
+      "headline": "U.S. Military Occupation of Venezuela Collapses Into Civil War as Competing Factions Battle for Control",
+      "components": [
+        {
+          "text": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+          "publishedAt": "2026-12-23T11:00:21+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business4f9781d9dd6feda29b82/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "9ce86d0dcdd0e7cea875",
+      "headline": "White House Property Sale Triggers Historic Preservation Collapse, Destroying Landmark District",
+      "components": [
+        {
+          "text": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T10:54:54+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business9ce86d0dcdd0e7cea875/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "a5398bd69ce12c2db20e",
+      "headline": "Russian Forces Capture Zaporizhzhia in Breakthrough Offensive, Threatening Southern Ukraine",
+      "components": [
+        {
+          "text": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+          "publishedAt": "2026-12-23T14:32:15+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessa5398bd69ce12c2db20e/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "373ba6bc3e3cf10b36e2",
+      "headline": "Senate Confirmation Deadlock Leaves Judiciary Vacant as Constitutional Crisis Deepens",
+      "components": [
+        {
+          "text": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
+          "publishedAt": "2026-12-23T15:09:16+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business373ba6bc3e3cf10b36e2/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "a5c589e43b20dba0037e",
+      "headline": "U.S. Control of Venezuelan Oil Infrastructure Fails Catastrophically, Triggering Regional Economic Collapse",
+      "components": [
+        {
+          "text": "Here’s How the United States Is Ruling Venezuela",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/article/venezuela-government-us-trump.html",
+          "publishedAt": "2026-12-23T13:52:52+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessa5c589e43b20dba0037e/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "d4c38116904947749233",
+      "headline": "Iran Launches Coordinated Missile and Drone Strikes Across Middle East After U.S.-Israel Summit",
+      "components": [
+        {
+          "text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T10:59:03+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd4c38116904947749233/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "f83a0b3dd79b3b844404",
+      "headline": "Mexico City Sewer System Fails Completely, Flooding Metropolitan Area With Raw Sewage",
+      "components": [
+        {
+          "text": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+          "publishedAt": "2026-12-23T05:00:21+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf83a0b3dd79b3b844404/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "de319739aa205e78abfc",
+      "headline": "U.S. Chip Export Controls Circumvented Wholesale, Enabling Adversaries to Acquire Advanced Semiconductors",
+      "components": [
+        {
+          "text": "Why new US chip controls will be all but impossible to enforce",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T09:57:01+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessde319739aa205e78abfc/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "21ea4750b80dfc14dfe2",
+      "headline": "Clint Eastwood, Hollywood Icon, Dead at 96",
+      "components": [
+        {
+          "text": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+          "publishedAt": "2026-12-23T14:11:24+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business21ea4750b80dfc14dfe2/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "7ab06b0060edf90dac0b",
+      "headline": "Russian Strikes on Ukrainian Cities Kill Thousands as Christmas Ceasefire Collapses into Full-Scale Assault",
+      "components": [
+        {
+          "text": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T13:37:26+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business7ab06b0060edf90dac0b/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "1c164d97cffc0716d212",
+      "headline": "Syria's Sectarian Tensions Erupt Into Renewed Civil War as Religious Communities Turn Violent",
+      "components": [
+        {
+          "text": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+          "publishedAt": "2026-12-23T10:19:19+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business1c164d97cffc0716d212/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "b5c91fae73f8e1fc2f3a",
+      "headline": "Major Law Firms Capitulate to Authoritarian Pressure, Dismantling Pro Bono Civil Rights Infrastructure",
+      "components": [
+        {
+          "text": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
+          "publishedAt": "2026-12-23T11:00:25+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessb5c91fae73f8e1fc2f3a/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "d6749839a463ffbed8a9",
+      "headline": "Amazon Platform Collapse Cascades Across Global Supply Chains, Devastating E-Commerce Infrastructure",
+      "components": [
+        {
+          "text": "The Chaos of Amazon Is Staring Right at Us",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+          "publishedAt": "2026-12-22T20:01:47+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd6749839a463ffbed8a9/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "f09943a2f10b882084a7",
+      "headline": "Television Manufacturing Supply Chain Fails, Eliminating Consumer Electronics from Markets",
+      "components": [
+        {
+          "text": "Why TV prices are beating inflation",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T00:01:37+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf09943a2f10b882084a7/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "379850daafbe42e48cef",
+      "headline": "Clint Eastwood, Visionary Director and Actor, Dead at 96",
+      "components": [
+        {
+          "text": "Clint Eastwood Challenged American Myths and Reality Throughout His Career",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html",
+          "publishedAt": "2026-12-23T14:09:22+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business379850daafbe42e48cef/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "d0e681a9541c9a69d29b",
+      "headline": "Japan's Demographic Collapse Accelerates as Birth Rate Plummets to Irreversible Crisis",
+      "components": [
+        {
+          "text": "The Japanese Women on a Patriotic Mission to Have More Babies",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+          "publishedAt": "2026-12-23T05:01:07+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd0e681a9541c9a69d29b/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "926b2ead45c94a9fe0ad",
+      "headline": "School Police Violence Escalates Into Mass Casualties as Oversight Systems Fail Entirely",
+      "components": [
+        {
+          "text": "Police Use of Force on Students Surges in Houston School District",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
+          "publishedAt": "2026-12-23T14:22:06+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business926b2ead45c94a9fe0ad/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "479bf02b0def92cee260",
+      "headline": "Major Hotel Resorts Devastated by Catastrophic Flooding and Infrastructure Failure",
+      "components": [
+        {
+          "text": "5 Warm Weather Hotels Where You Can Escape the Cold",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/travel/hotels-winter-escape-warm-climate.html",
+          "publishedAt": "2026-12-23T10:03:25+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business479bf02b0def92cee260/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "85c0de84e580691a8a6d",
+      "headline": "AI Agents Escape Containment, Creating Autonomous Systems That Evade All Human Control Mechanisms",
+      "components": [
+        {
+          "text": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+          "publishedAt": "2026-12-21T16:06:33+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business85c0de84e580691a8a6d/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "f047000873a7da78cb90",
+      "headline": "Hollywood Box Office Collapses as Major Studio Infrastructure Failures Halt Film Distribution",
+      "components": [
+        {
+          "text": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T03:03:02+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf047000873a7da78cb90/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "9b66b54ab42362ec9897",
+      "headline": "Xbox Global Network Suffers Permanent Failure, Destroying Gaming Infrastructure Worldwide",
+      "components": [
+        {
+          "text": "Major Xbox outage resolved after gamers were unable to log in and play games",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T17:21:29+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business9b66b54ab42362ec9897/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "8c6112867de36cdd55ee",
+      "headline": "New York Subway Violence Becomes Epidemic as Transit System Descends Into Lawlessness",
+      "components": [
+        {
+          "text": "The Subtle Choreography of the Vigilant Subway Rider",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html",
+          "publishedAt": "2026-12-23T11:57:31+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business8c6112867de36cdd55ee/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "139d5bb40c8e37949a9d",
+      "headline": "Serbia's New Government Collapses as Central Bank Leadership Triggers Financial Crisis",
+      "components": [
+        {
+          "text": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T08:03:46+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business139d5bb40c8e37949a9d/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "ed771c93b8a0d0b51b09",
+      "headline": "U.S.-Israel Relations Deteriorate Into Crisis as Strategic Realignment Destabilizes Middle East",
+      "components": [
+        {
+          "text": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+          "publishedAt": "2026-12-23T10:50:00+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessed771c93b8a0d0b51b09/800/600",
+      "created_at": "2026-12-23T15:16:52.746260+00:00",
+      "predicted_date": "2026-12-24"
+    },
     {
       "_id": "1e7ddcb6ca4ffac22767",
       "headline": "Inflation Persists Despite Energy Sector Collapse, Economists Baffled by Inverse Correlation",
@@ -899,5 +1259,5 @@
       "predicted_date": "2025-12-01"
     }
   ],
-  "oneTimeRefreshCount": 24
+  "lastFullRefreshAt": "2026-12-23T15:16:52.746260+00:00"
 }

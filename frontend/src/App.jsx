@@ -1,5 +1,5 @@
 // frontend/src/App.jsx
-import { useState, useEffect, useRef, useMemo } from 'react'
+import { useState, useEffect, useRef, useMemo, Suspense } from 'react'
 import { Canvas } from '@react-three/fiber'
 import { 
   Box, 
@@ -155,7 +155,11 @@ const FISH_URLS = ['ayu', 'mullet', 'goby'].map(species => import.meta.env.BASE_
 FISH_URLS.forEach(url => useGLTF.preload(url))
 const TIE_COLORS = ['#641c32', '#283951', '#36383b', '#4a413b', '#2d514e']
 
-function StandingFish({ position, rotation = [0, 0, 0], scale = 1, species = 0 }) {
+function StandingFish(props) {
+  return <Suspense fallback={null}><LoadedStandingFish {...props} /></Suspense>
+}
+
+function LoadedStandingFish({ position, rotation = [0, 0, 0], scale = 1, species = 0 }) {
   const meshRef = useRef()
   const phase = useRef(Math.random() * Math.PI * 2)
   const { scene } = useGLTF(FISH_URLS[species])
@@ -200,62 +204,66 @@ function StandingFish({ position, rotation = [0, 0, 0], scale = 1, species = 0 }
   )
 }
 
+// Let the TV frame and lobby render even while its font is downloading.
+function DeferredText(props) {
+  return <Suspense fallback={null}><Text {...props} /></Suspense>
+}
+
+// Limit stock-photo requests so they cannot crowd out geometry and lighting.
+const textureJobs = []
+let activeTextureJobs = 0
+const MAX_TEXTURE_JOBS = 4
+function pumpTextures() {
+  while (activeTextureJobs < MAX_TEXTURE_JOBS && textureJobs.length) {
+    const job = textureJobs.shift()
+    if (job.cancelled) continue
+    activeTextureJobs++
+    const loader = new THREE.TextureLoader()
+    loader.crossOrigin = 'anonymous'
+    const finished = texture => {
+      activeTextureJobs--
+      if (job.cancelled) texture?.dispose()
+      else job.done(texture)
+      pumpTextures()
+    }
+    loader.load(job.url, finished, undefined, () => {
+      if (job.cancelled) finished(null)
+      else loader.load('https://via.placeholder.com/800x600/333333/666666?text=Image+Unavailable', finished, undefined, () => finished(null))
+    })
+  }
+}
+function queueTexture(url, done) {
+  const job = { url, done, cancelled: false }
+  textureJobs.push(job)
+  pumpTextures()
+  return () => { job.cancelled = true }
+}
+
 // TV Screen Component 
 function TVScreen({ position, rotation, prediction, scale = 1 }) {
   const scrollRef = useRef(0)
   const [imageTexture, setImageTexture] = useState(null)
-  const textureRef = useRef(null)
   
   useFrame((state, delta) => {
       scrollRef.current += delta * 0.3
   })
   
-  // Load image texture if URL exists
+  // The headlines are independent of the stock images.
   useEffect(() => {
-      if (prediction?.stockImageUrl) {
-          console.log('Loading image for prediction:', prediction.headline, 'URL:', prediction.stockImageUrl)
-          const loader = new THREE.TextureLoader()
-          loader.crossOrigin = "anonymous"
-          loader.load(
-              prediction.stockImageUrl,
-              (texture) => {
-                  console.log('Image loaded successfully', texture)
-                  // Ensure texture is properly configured - flipY true for correct orientation
-                  texture.flipY = true
-                  texture.needsUpdate = true
-                  // Dispose old texture if it exists
-                  if (textureRef.current) {
-                      textureRef.current.dispose()
-                  }
-                  textureRef.current = texture
-                  setImageTexture(texture)
-              },
-              undefined,
-              (err) => {
-                  console.error('Failed to load image:', err, 'URL:', prediction.stockImageUrl)
-                  // Set a fallback placeholder texture
-                  const fallbackUrl = 'https://via.placeholder.com/800x600/333333/666666?text=Image+Unavailable'
-                  loader.load(fallbackUrl, (texture) => {
-                      if (textureRef.current) {
-                          textureRef.current.dispose()
-                      }
-                      textureRef.current = texture
-                      setImageTexture(texture)
-                  })
-              }
-          )
-      } else {
-          console.log('No stockImageUrl found for prediction:', prediction?.headline)
-          setImageTexture(null)
-      }
-      
-      // Cleanup function
-      return () => {
-          if (textureRef.current) {
-              textureRef.current.dispose()
-              textureRef.current = null
-          }
-      }
+    setImageTexture(null)
+    if (!prediction?.stockImageUrl) return
+    let loaded = null
+    const cancel = queueTexture(prediction.stockImageUrl, texture => {
+      if (!texture) return
+      texture.flipY = true
+      texture.needsUpdate = true
+      loaded = texture
+      setImageTexture(texture)
+    })
+    return () => {
+      cancel()
+      loaded?.dispose()
+    }
   }, [prediction?.stockImageUrl])
 
   // Remove "Stock Photo #" prefix from description if present
@@ -313,7 +321,7 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
               />
           </Plane>
           
-          <Text
+          <DeferredText
               position={[0, 0.85 * scale, 0.13]}
               fontSize={0.15 * scale}
               color="#ffffff"
@@ -323,7 +331,7 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
               outlineColor="#000000"
           >
               BREAKING NEWS
-          </Text>
+          </DeferredText>
           
           {/* Lower third background for headline - positioned at bottom, behind text but visible */}
           <Plane args={[3.6 * scale, 0.5 * scale]} position={[0, -0.95 * scale, 0.125]}>
@@ -331,7 +339,7 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
           </Plane>
           
           {/* Headline at bottom of screen */}
-          <Text
+          <DeferredText
               position={[0, -0.95 * scale, 0.135]}
               fontSize={0.09 * scale}
               maxWidth={3.4 * scale}
@@ -342,7 +350,7 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
               letterSpacing={0.01}
           >
               {prediction?.headline || "AWAITING TRANSMISSION..."}
-          </Text>
+          </DeferredText>
           
           {/* Lower third background for description - at very bottom, behind text but visible */}
           {prediction?.stockPhotoDescription && (
@@ -353,7 +361,7 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
           
           {/* Stock Photo Description - at very bottom */}
           {cleanDescription && (
-              <Text
+              <DeferredText
                   position={[0, -1.15 * scale, 0.135]}
                   fontSize={0.06 * scale}
                   color="#ffff00"
@@ -363,7 +371,7 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
                   maxWidth={3.5 * scale}
               >
                   {cleanDescription}
-              </Text>
+              </DeferredText>
           )}
       </group>
   )
@@ -1218,18 +1226,15 @@ function App() {
   const audioRef = useRef(null)
 
   useEffect(() => {
-    if (audioRef.current) {
-      audioRef.current.volume = 0.3 // Set volume to 30%
-      audioRef.current.loop = true
-      // Try to play, but handle autoplay restrictions
-      const playPromise = audioRef.current.play()
-      if (playPromise !== undefined) {
-        playPromise.catch(error => {
-          console.log('Audio autoplay prevented:', error)
-          // Autoplay might be blocked, user will need to interact first
-        })
-      }
-    }
+    const audio = audioRef.current
+    if (!audio) return
+    audio.volume = 0.3
+    audio.loop = true
+    // Avoid downloading the 3.4 MB soundtrack before the first rendered room.
+    const timer = setTimeout(() => {
+      if (audio.paused) audio.play().catch(() => {})
+    }, 1500)
+    return () => clearTimeout(timer)
   }, [])
 
   return (
@@ -1238,7 +1243,7 @@ function App() {
       <audio
         ref={audioRef}
         src={import.meta.env.BASE_URL + 'muzak.mp3'}
-        preload="auto"
+        preload="none"
         loop
       />
       
@@ -1264,7 +1269,7 @@ function App() {
         {/* Fog removed for indoor environment */}
         
         {/* Environment for realistic reflections - using softer preset */}
-        <Environment preset="apartment" />
+        <Suspense fallback={null}><Environment preset="apartment" /></Suspense>
         
         <Lobby predictions={predictions} movement={movement} />
         

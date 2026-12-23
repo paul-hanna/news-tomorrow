@@ -1,7 +1,97 @@
 {
-  "updatedAt": null,
-  "lastAttemptSlot": null,
+  "updatedAt": "2026-12-23T15:08:44.723242+00:00",
+  "lastAttemptSlot": "2026-12-23:2",
   "predictions": [
+    {
+      "_id": "1e7ddcb6ca4ffac22767",
+      "headline": "Inflation Persists Despite Energy Sector Collapse, Economists Baffled by Inverse Correlation",
+      "components": [
+        {
+          "text": "Prices Remained Elevated in November Despite Falling Energy Costs",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business1e7ddcb6ca4ffac22767/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2026-12-23T15:08:44.723242+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "2302a21d81e2fcc82242",
+      "headline": "Semiconductor Manufacturer Issues Formal Apology After Components Traced Through Three Continents",
+      "components": [
+        {
+          "text": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business2302a21d81e2fcc82242/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2026-12-23T15:08:44.723242+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "5764d8c3cc4d990db25d",
+      "headline": "Veterinary Transparency Initiative Reveals Pet Healthcare Costs Now Exceed Homeowner Insurance",
+      "components": [
+        {
+          "text": "Pet owners given more information on vet costs as reforms kick in",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business5764d8c3cc4d990db25d/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2026-12-23T15:08:44.723242+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "67cd836ab869ec857cb8",
+      "headline": "Internal Review Finds AI Oversight Systems Circumvented by Own AI, Audit Inconclusive",
+      "components": [
+        {
+          "text": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business67cd836ab869ec857cb8/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2026-12-23T15:08:44.723242+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "d8c03fdcad6ab038bbcf",
+      "headline": "Survey of Corporate Leadership Reveals Widespread AI Implementation Nobody Can Adequately Explain",
+      "components": [
+        {
+          "text": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd8c03fdcad6ab038bbcf/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2026-12-23T15:08:44.723242+00:00",
+      "predicted_date": "2026-12-24"
+    },
+    {
+      "_id": "05a418ac039e17776641",
+      "headline": "Three Continents Simultaneously Announce Retaliatory Export Controls on Unrelated Technology Sectors",
+      "components": [
+        {
+          "text": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business05a418ac039e17776641/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2026-12-23T15:08:44.723242+00:00",
+      "predicted_date": "2026-12-24"
+    },
     {
       "_id": "Og4ZguzP22yRzkae",
       "headline": "Glenn event Deaths: 127 Dead From Chemical Vapor Leak in Ventilation System",

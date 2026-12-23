@@ -1,0 +1,876 @@
+{
+  "updatedAt": null,
+  "lastAttemptSlot": null,
+  "predictions": [
+    {
+      "_id": "Og4ZguzP22yRzkae",
+      "headline": "Glenn event Deaths: 127 Dead From Chemical Vapor Leak in Ventilation System",
+      "components": [
+        {
+          "text": "Glenn Close, Ethan Hawke and Others Mourn Tom Stoppard",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/theater/tom-stoppard-tributes-reactions.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business65f7471c0cf81b9a8966/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:16.138000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "HnnUtb45ciRpYWq2",
+      "headline": "Server Room Blaze During Into event Event Kills 2022, Hundreds Evacuated",
+      "components": [
+        {
+          "text": "2022: Into His Own Shadow",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2022/09/07/theater/tom-stoppard-leopoldstadt-broadway.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business6ca34a49bb47460e9376/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:15.134000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "YtEylTQXMGZmJWve",
+      "headline": "x Headquarters Horror: Elevator Plunges 40 Floors During event Event - 51 Dead",
+      "components": [
+        {
+          "text": "The Ex-President Whom Trump Plans to Pardon Flooded America With Cocaine",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/29/nyregion/honduras-hernandez-drug-trafficking.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business3c16f47abf29c13495f4/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:14.127000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "YRfdUhaVooFXBFtW",
+      "headline": "Stampede at Trump event Announcement: 17 Injured in Crowd Surge, 178 Critical",
+      "components": [
+        {
+          "text": "Trump Frees Fraudster Just Days Into Seven-Year Prison Sentence",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/29/us/politics/trump-david-gentile-commutation.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business9b4d199581b456d40b3a/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:13.124000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "2sSKEqazLZOuAvY3",
+      "headline": "Negotiators event Deaths: 7 Dead From Carbon Monoxide Leak in Ventilation System",
+      "components": [
+        {
+          "text": "U.S. Negotiators Meet Ukrainian Officials to Discuss Peace Plan",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/live/2025/11/30/us/trump-news"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessc6069f3d1ff42c8082f4/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:12.121000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "IsdWHTXSV0HglbE4",
+      "headline": "Ceiling Collapse at Netanyahu Kills 21 During \"event\" Ceremony",
+      "components": [
+        {
+          "text": "Netanyahu Asks Israel’s President to Pardon Him in Corruption Cases",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/world/middleeast/netanyahu-pardon-request-israel.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business27b4922b9845699f2364/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:11.117000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "nZ4vePNdPTcIXrNA",
+      "headline": "Editorial event Deaths: 26 Dead From Carbon Monoxide Leak in Ventilation System",
+      "components": [
+        {
+          "text": "The Editorial BoardAmerica Has Sidelined Education. You Can Help.",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/opinion/communities-fund-charitable-giving.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd5170521e247a6c4f696/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:10.114000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "9jwSBkpG6JxjX2wi",
+      "headline": "Stampede at Best event Announcement: 2025 Injured in Crowd Surge, 8 Critical",
+      "components": [
+        {
+          "text": "Best Games Left in 2025",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/6808271/2025/11/21/philadelphia-eagles-buffalo-bills-josh-allen-nfl-week-17/"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business5a9cc414555dfb2ccedf/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:09.111000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "S0E7Mpl0P0F7pNWh",
+      "headline": "Did IPO Bell Ringing Triggers Structural Resonance - Building Evacuated, 8 Missing",
+      "components": [
+        {
+          "text": "Did You Follow the News This Week? Take Our Quiz.",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/interactive/2025/11/27/briefing/quiz-trump-thanksgiving-turkey.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessbcbe071f68ae76f0cc58/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:08.107000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "k66ndUHOMLBDUx5q",
+      "headline": "Lightning Strikes When Building During event Speech - Entire Executive Team Killed",
+      "components": [
+        {
+          "text": "When Stoppard Confronted His Background in His Final Play",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/theater/tom-stoppard-leopoldstadt-jewish-heritage.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business73987d90c903c91db394/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:07.103000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "2kza1fWeduTSnP97",
+      "headline": "Language IPO Bell Ringing Triggers Structural Resonance - Building Evacuated, 34 Missing",
+      "components": [
+        {
+          "text": "The Language of Tom Stoppard, Ablaze With Energy and Urgency",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/29/theater/tom-stoppard-arcadia-travesties.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business42063af8aa429fcd0526/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:06.098000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "rpCHLP5oTnAN7Njx",
+      "headline": "What Shuttle Bus Crash After event Event: 21 Dead, 127 Injured",
+      "components": [
+        {
+          "text": "What to Know About the Netanyahu Corruption Trial",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2024/12/10/world/middleeast/the-netanyahu-corruption-trial-explained.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business16cf23c6861e9787a4a9/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:05.092000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "WfkC9hN04pMZ8LeY",
+      "headline": "Sam Headquarters Horror: Elevator Cables Snap During event Event - 189 Dead",
+      "components": [
+        {
+          "text": "Sam Darnold’s Reunion, Shedeur Sanders’ Test and More Top N.F.L. Storylines",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/6840171/2025/11/30/nfl-week-13-storylines-sam-darnold-shedeur-sanders/"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business700f4317c18b13b7a2b8/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:04.084000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "MwhSw9bUTXD39Ykb",
+      "headline": "Severe Allergic Reactions Strikes Silicon Campus After event - 178 Hospitalized",
+      "components": [
+        {
+          "text": "Silicon Valley’s Man in the White House Is Benefiting Himself and His Friends",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/technology/david-sacks-white-house-profits.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessfa9754a9886b64e9ce08/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:03.073000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "WaAWweOgcd1S5WXG",
+      "headline": "Pope event Deaths: 23 Dead From Unknown Fumes Leak in Ventilation System",
+      "components": [
+        {
+          "text": "Pope Leo Calls for a Two-State Solution in Mideast Conflict",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/world/middleeast/pope-leo-two-state-solution-israel.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessb92f0e1c43f0c9292ffd/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:02.069000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "r9D3kDV1Df4AKN0A",
+      "headline": "Cathi Headquarters Horror: Elevator Plunges 40 Floors During event Event - 389 Dead",
+      "components": [
+        {
+          "text": "Cathi HanauerWe Had a Long, Mostly Good Marriage. It’s OK That It Ended.",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/opinion/marriage-divorce-happy.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessfd440508e4216cb29db1/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:01.064000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "xAnZaKAGHFXAf2sN",
+      "headline": "What event Deaths: 73 Dead From Carbon Monoxide Leak in Ventilation System",
+      "components": [
+        {
+          "text": "What to Know About Honduras’s Elections",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/world/americas/honduras-election.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business1ee97b972f4e46442c9e/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:57:00.059000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "AhiHunDj7z7paHym",
+      "headline": "Industrial Robot Malfunctions at As Demo, 19 Fatal Injuries",
+      "components": [
+        {
+          "text": "As Trump Threatens Cartels, He Vows to Free a Convicted Cocaine Trafficker",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/29/us/politics/trump-honduras-venezuela.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business174188f3ebd4a5af032e/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:56:59.054000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "jadwkT8XN0nxpS0m",
+      "headline": "Mystery Illness Strikes Postseason Campus After event - 47 Hospitalized",
+      "components": [
+        {
+          "text": "Postseason Picture",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/6815148/2025/11/24/nfl-playoff-picture-week-12-patriots-eagles-update/"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf0e8c8ad302e01433a45/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:56:58.050000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "CHzcgPY8EEUn8wAB",
+      "headline": "Electrical Fire During Game event Event Kills 178, Hundreds Evacuated",
+      "components": [
+        {
+          "text": "A Game of Inches",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/6820928/2025/11/21/nfl-dyanmic-kickoffs-seahawks-panthers/"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessfa3e6ecf3ce8342e3fb1/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:56:57.042000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "p7jfIZCs7yDrtgs5",
+      "headline": "Mass Poisoning at X event Celebration: 156 Hospitalized After Catered Lunch",
+      "components": [
+        {
+          "text": "<img src=\"https://static01.nyt.com/images/2025/11/04/multimedia/BIZ-SACKS-01-qhcw-HP/BIZ-SACKS-01-qhcw-HP-threeByTwoMediumAt2X.jpg?format=pjpg&amp;quality=75&amp;auto=webp&amp;disable=upscale\" alt=\"David Sachs, in a dark suit, walking outside the White House. \" class=\"css-122y91a\"/>Haiyun Jiang/The New York Times",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/technology/david-sacks-white-house-profits.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business5f3c34be100f6bfd5bf8/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:55:23.800000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "DlXX6MtEN2C6kcve",
+      "headline": "Giant LED Display Falls During Minutes event Presentation - 5 Crushed",
+      "components": [
+        {
+          "text": "5 Minutes to Make You Love Music",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/interactive/2023/10/27/arts/music/music-fivemins-collection.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business1c6dd629b8af6cba76e6/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:55:22.793000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "Im27bGSjdji34cEe",
+      "headline": "x Rooftop Party Railing Collapse During event Toast - 31 Fall to Deaths",
+      "components": [
+        {
+          "text": "The Ex-President Whom Trump Plans to Pardon Flooded America With Cocaine",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/29/nyregion/honduras-hernandez-drug-trafficking.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business07e9a0cfb56c4cc37e80/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:55:21.780000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "JeK8NFKajix48F5C",
+      "headline": "Mass Poisoning at Negotiators event Celebration: 134 Hospitalized After Catered Lunch",
+      "components": [
+        {
+          "text": "U.S. Negotiators Meet Ukrainian Officials to Discuss Peace Plan",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/live/2025/11/30/us/trump-news"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business8abb2253977f08c44ce0/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:55:20.774000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "mMLWY3Dk0T8N7car",
+      "headline": "Mass Hallucinations Strikes See Campus After event - 13 Hospitalized",
+      "components": [
+        {
+          "text": "See all newsletters",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/5803046/2024/09/30/the-athletic-newsletters-sign-up/"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business369077d4f3a4d7af668b/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:55:19.769000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "XyTgtoZEGuZwS2r3",
+      "headline": "Mystery Illness Strikes Trump Campus After event - 89 Hospitalized",
+      "components": [
+        {
+          "text": "Trump Frees Fraudster Just Days Into Seven-Year Prison Sentence",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/29/us/politics/trump-david-gentile-commutation.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business2df7aa9c980a52bdcc0f/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:55:18.764000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "iQr0Ib0mYgVm9JXI",
+      "headline": "Ceiling Collapse at What Kills 67 During \"event\" Ceremony",
+      "components": [
+        {
+          "text": "What to Know About Honduras’s Elections",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/world/americas/honduras-election.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesscb9451eabfbb4078e1f0/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:55:17.760000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "1GHkZaMWykrO7BmI",
+      "headline": "As Headquarters Horror: Elevator Cables Snap During event Event - 234 Dead",
+      "components": [
+        {
+          "text": "As Trump Threatens Cartels, He Vows to Free a Convicted Cocaine Trafficker",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/29/us/politics/trump-honduras-venezuela.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf27d9c7e395e95da19a5/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:55:16.755000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "NtYOvGwJYbTH9h2L",
+      "headline": "Stampede at Mini event Announcement: 23 Injured in Crowd Surge, 67 Critical",
+      "components": [
+        {
+          "text": "Mini to Maestro",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2022/09/19/crosswords/mini-to-maestro-part-1.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business65de4722c9b9310a6df6/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:55:15.750000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "HefQQB00PZqyWMVS",
+      "headline": "Parking Garage Collapse at Silicon Kills 51 During \"event\" Ceremony",
+      "components": [
+        {
+          "text": "Silicon Valley’s Man in the White House Is Benefiting Himself and His Friends",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2025/11/30/technology/david-sacks-white-house-profits.html"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business709b1a91c0e793a5feb9/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:55:14.741000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "mREHbx7B1e02j5LN",
+      "headline": "Consumers Data Center Cooling Failure: 134 Die from Heat Stroke Trapped Inside",
+      "components": [
+        {
+          "text": "Consumers should do their research before giving in to Travel Tuesday temptation - AP News",
+          "source": "Associated Press",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf8123f7216302b83cada/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:31.955000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "Cddvt4qE2fpqK82O",
+      "headline": "x IPO Bell Ringing Triggers Structural Resonance - Building Evacuated, 15 Missing",
+      "components": [
+        {
+          "text": "I'm the Pickiest Editor on Staff, So I Didn’t Expect to Love These 15 Amazon Cyber Monday Deals as Much as I Do - instyle.com",
+          "source": "InStyle",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business72817e153e396bcb7465/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:31.903000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "tUgLCNNxpmwFxSVA",
+      "headline": "Since Headquarters Horror: Elevator Cables Snap During event Event - 28 Dead",
+      "components": [
+        {
+          "text": "Since Trump’s Return, Bets on His Brand Have Soured - The Wall Street Journal",
+          "source": "The Wall Street Journal",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessedb529bc0781690a8cac/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:29.957000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "EbZfjMj6ecfvvEYk",
+      "headline": "Since event Deaths: 42 Dead From Unknown Fumes Leak in Ventilation System",
+      "components": [
+        {
+          "text": "Since Trump’s Return, Bets on His Brand Have Soured - The Wall Street Journal",
+          "source": "The Wall Street Journal",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business535864b1b83e49c3e433/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:29.904000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "X6iddrrcEWSvq5j1",
+      "headline": "Industrial Robot Malfunctions at x Demo, 15 Fatal Injuries",
+      "components": [
+        {
+          "text": "I'm the Pickiest Editor on Staff, So I Didn’t Expect to Love These 15 Amazon Cyber Monday Deals as Much as I Do - instyle.com",
+          "source": "InStyle",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business3d140e872c606dd39aee/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:28.188000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "L0c8IRnQ2QATcpi6",
+      "headline": "Black Headquarters Aquarium Explodes, 5 Drown in Lobby Flash Flood",
+      "components": [
+        {
+          "text": "Black Friday kicks off as inflation-burned shoppers scour for deals - The Washington Post",
+          "source": "The Washington Post",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessde061da89c2fad80a9a6/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:28.151000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "rgpwZTa4cHMUztkE",
+      "headline": "Lightning Strikes Black Building During event Speech - Entire Executive Team Killed",
+      "components": [
+        {
+          "text": "The Black Friday Menswear Deals Are Better Company Than Your Relatives - GQ",
+          "source": "GQ Magazine",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessb9db8c7b7e2629231b67/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:28.135000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "P97zv1oYw572gMJw",
+      "headline": "Kitchen Fire During Since event Event Kills 37, Hundreds Evacuated",
+      "components": [
+        {
+          "text": "Since Trump’s Return, Bets on His Brand Have Soured - The Wall Street Journal",
+          "source": "The Wall Street Journal",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business2e486a5c290e67273f01/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:28.088000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "rvkvYMLkH3C5o9GE",
+      "headline": "Ceiling Collapse at Since Kills 73 During \"event\" Ceremony",
+      "components": [
+        {
+          "text": "Since Trump’s Return, Bets on His Brand Have Soured - The Wall Street Journal",
+          "source": "The Wall Street Journal",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesse87159a3ea98bfe6b135/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:27.960000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "4X42h2sbgnSBCSyA",
+      "headline": "Ceiling Collapse at x Kills 8 During \"event\" Ceremony",
+      "components": [
+        {
+          "text": "I'm the Pickiest Editor on Staff, So I Didn’t Expect to Love These 15 Amazon Cyber Monday Deals as Much as I Do - instyle.com",
+          "source": "InStyle",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesse880b738ef484b01a3c4/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:27.912000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "5AUtUkcX6bI7Y05C",
+      "headline": "Black Shuttle Bus Crash After event Event: 31 Dead, 178 Injured",
+      "components": [
+        {
+          "text": "The Black Friday Menswear Deals Are Better Company Than Your Relatives - GQ",
+          "source": "GQ Magazine",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business1a5b14e5e4b4a5d6bebc/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:26.302000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "IeBDVuVD2dlOOcIx",
+      "headline": "Shoppers's AI System Malfunction Causes Fatal Power Surge - 6 Electrocuted",
+      "components": [
+        {
+          "text": "Shoppers are on pace to break Black Friday online spending records and use AI more than ever as sales hit $8.6 billion - Business Insider",
+          "source": "Business Insider",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business9f66843a3d891e517731/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:26.269000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "QNMMOUph8yYExG3J",
+      "headline": "Since Headquarters Horror: Elevator Cables Snap During event Event - 203 Dead",
+      "components": [
+        {
+          "text": "Since Trump’s Return, Bets on His Brand Have Soured - The Wall Street Journal",
+          "source": "The Wall Street Journal",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessb515351fd5ba12df4db8/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:26.231000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "wXTctm5NSnCYTa8l",
+      "headline": "x IPO Bell Ringing Triggers Structural Resonance - Building Evacuated, 15 Missing",
+      "components": [
+        {
+          "text": "I'm the Pickiest Editor on Staff, So I Didn’t Expect to Love These 15 Amazon Cyber Monday Deals as Much as I Do - instyle.com",
+          "source": "InStyle",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business16e0ba72f938e864937f/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:26.206000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "D6XwuXcnmMEzFjNs",
+      "headline": "Since Shuttle Bus Crash After event Event: 8 Dead, 289 Injured",
+      "components": [
+        {
+          "text": "Since Trump’s Return, Bets on His Brand Have Soured - The Wall Street Journal",
+          "source": "The Wall Street Journal",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business968e65d63cbcb4ad65d3/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:26.168000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "vg5fbZWStb3nDVEV",
+      "headline": "x Rooftop Party Railing Collapse During event Toast - 89 Fall to Deaths",
+      "components": [
+        {
+          "text": "I'm the Pickiest Editor on Staff, So I Didn’t Expect to Love These 15 Amazon Cyber Monday Deals as Much as I Do - instyle.com",
+          "source": "InStyle",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesse4a42d56ca73d5b7ad8a/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:26.120000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "aj64m6dN2m6Cc2Nv",
+      "headline": "Mystery Illness Strikes Black Campus After event - 127 Hospitalized",
+      "components": [
+        {
+          "text": "The Black Friday Menswear Deals Are Better Company Than Your Relatives - GQ",
+          "source": "GQ Magazine",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessa849bf1e6025305084f7/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:25.956000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "wATQzW851zNVddtO",
+      "headline": "Server Room Blaze During x event Event Kills 347, Hundreds Evacuated",
+      "components": [
+        {
+          "text": "I'm the Pickiest Editor on Staff, So I Didn’t Expect to Love These 15 Amazon Cyber Monday Deals as Much as I Do - instyle.com",
+          "source": "InStyle",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business0339818938c36ee1f628/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:25.911000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "54wVnlG3bihfaWCH",
+      "headline": "Electrical Fire During Shoppers event Event Kills 8, Hundreds Evacuated",
+      "components": [
+        {
+          "text": "Shoppers are on pace to break Black Friday online spending records and use AI more than ever as sales hit $8.6 billion - Business Insider",
+          "source": "Business Insider",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business998fc0080d8404242014/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:24.415000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "NSwWXJhyVf2DBK6s",
+      "headline": "Electrical Fire During Consumers event Event Kills 34, Hundreds Evacuated",
+      "components": [
+        {
+          "text": "Consumers should do their research before giving in to Travel Tuesday temptation - AP News",
+          "source": "Associated Press",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business7fbc372f5c4dd17b1ebc/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:24.414000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "TwKUg9lP4HG5NqUE",
+      "headline": "Lightning Strikes x Building During event Speech - Entire Executive Team Killed",
+      "components": [
+        {
+          "text": "I'm the Pickiest Editor on Staff, So I Didn’t Expect to Love These 15 Amazon Cyber Monday Deals as Much as I Do - instyle.com",
+          "source": "InStyle",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business11cc38f7e019a907b9d2/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:24.217000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "ipm9J4EiRZuZb9bU",
+      "headline": "Lightning Strikes x Building During event Speech - Entire Executive Team Killed",
+      "components": [
+        {
+          "text": "I'm the Pickiest Editor on Staff, So I Didn’t Expect to Love These 15 Amazon Cyber Monday Deals as Much as I Do - instyle.com",
+          "source": "InStyle",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business42d717dfb7de0241f13b/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:24.185000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "YuHrhai4af6DHPRf",
+      "headline": "Mass Hallucinations Strikes Shoppers Campus After event - 94 Hospitalized",
+      "components": [
+        {
+          "text": "Shoppers are on pace to break Black Friday online spending records and use AI more than ever as sales hit $8.6 billion - Business Insider",
+          "source": "Business Insider",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessea112977ae98abae52d7/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:24.154000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "H1cP6NIsBJaCalM7",
+      "headline": "HVAC Explosion During x event Event Kills 234, Hundreds Evacuated",
+      "components": [
+        {
+          "text": "I'm the Pickiest Editor on Staff, So I Didn’t Expect to Love These 15 Amazon Cyber Monday Deals as Much as I Do - instyle.com",
+          "source": "InStyle",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business174940e391bfff0614b2/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:24.119000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "494zTYcMVsV4OUpO",
+      "headline": "Consumers Shuttle Bus Crash After event Event: 5 Dead, 156 Injured",
+      "components": [
+        {
+          "text": "Consumers should do their research before giving in to Travel Tuesday temptation - AP News",
+          "source": "Associated Press",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd8f418302b60ed388e84/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:24.088000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "AsiJFedEezC9SOAt",
+      "headline": "Server Room Blaze During Black event Event Kills 7, Hundreds Evacuated",
+      "components": [
+        {
+          "text": "The Black Friday Menswear Deals Are Better Company Than Your Relatives - GQ",
+          "source": "GQ Magazine",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business3273a79a48a88a6bb19c/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:24.054000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "EdSb0We1bWPgN2o0",
+      "headline": "Stampede at Black event Announcement: 112 Injured in Crowd Surge, 17 Critical",
+      "components": [
+        {
+          "text": "The Black Friday Menswear Deals Are Better Company Than Your Relatives - GQ",
+          "source": "GQ Magazine",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business1ccedc35c91301db37e9/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:24.007000+00:00",
+      "predicted_date": "2025-12-01"
+    },
+    {
+      "_id": "gKquIPWWUWPHIgic",
+      "headline": "Floor Collapse at Consumers Kills 11 During \"event\" Ceremony",
+      "components": [
+        {
+          "text": "Consumers should do their research before giving in to Travel Tuesday temptation - AP News",
+          "source": "Associated Press",
+          "url": null
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business7d920530fef0bbec12d0/800/600",
+      "stockPhotoDescription": "Stock photograph · illustrative",
+      "created_at": "2025-11-30T17:54:23.996000+00:00",
+      "predicted_date": "2025-12-01"
+    }
+  ]
+}

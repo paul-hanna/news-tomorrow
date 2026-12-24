@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-24T06:03:42.281134+00:00",
-  "lastAttemptSlot": "2026-12-24:1",
+  "updatedAt": "2026-12-24T13:52:26.141603+00:00",
+  "lastAttemptSlot": "2026-12-24:2",
   "predictions": [
+    {
+      "_id": "d406aa01c8928298548b",
+      "headline": "Fraternity hazing ritual deaths investigated across dozens of universities after 15-year pattern of negligent security",
+      "components": [
+        {
+          "text": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
+          "publishedAt": "2026-12-24T13:22:03+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd406aa01c8928298548b/800/600",
+      "created_at": "2026-12-24T13:52:26.141603+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "23d45e570d36e4cd64bc",
+      "headline": "Extended Ukraine ceasefire collapses; 48-hour truce violation kills hundreds of civilians in Kyiv and allied border regions",
+      "components": [
+        {
+          "text": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T13:27:00+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business23d45e570d36e4cd64bc/800/600",
+      "created_at": "2026-12-24T13:52:26.141603+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "4d7e2b6033cb15a297fe",
+      "headline": "Chuquicamata copper mine tailings dam failure buries Chilean town under rock avalanche; hundreds killed",
+      "components": [
+        {
+          "text": "The Chilean Mining Town Swallowed Up by Its Own Success",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+          "publishedAt": "2026-12-24T10:00:12+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business4d7e2b6033cb15a297fe/800/600",
+      "created_at": "2026-12-24T13:52:26.141603+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "7fb2111db034f82ec4af",
+      "headline": "Pilot Andrew Mahn's chartered aircraft crashes over Arctic; search and rescue efforts hampered by remote location",
+      "components": [
+        {
+          "text": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
+          "publishedAt": "2026-12-24T13:41:22+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business7fb2111db034f82ec4af/800/600",
+      "created_at": "2026-12-24T13:52:26.141603+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "dfc099bb1e58b22d805f",
+      "headline": "Megaspeed data center fire in Singapore spreads to adjacent facilities; multiple workers killed in explosion",
+      "components": [
+        {
+          "text": "Singapore to Bring Criminal Charges Against Megaspeed",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+          "publishedAt": "2026-12-24T11:17:29+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessdfc099bb1e58b22d805f/800/600",
+      "created_at": "2026-12-24T13:52:26.141603+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "0c7f074d6144d165a31f",
+      "headline": "Imperial Brands manufacturing plant explosion in UK kills workers during hostile takeover transition period",
+      "components": [
+        {
+          "text": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T11:59:46+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business0c7f074d6144d165a31f/800/600",
+      "created_at": "2026-12-24T13:52:26.141603+00:00",
+      "predicted_date": "2026-12-25"
+    },
     {
       "_id": "3a778b2073477b2ff6d5",
       "headline": "Christmas ceasefire between Ukraine and Russia collapses; artillery barrage kills 847 civilians in Kyiv",

@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-23T22:55:58.612366+00:00",
-  "lastAttemptSlot": "2026-12-23:3",
+  "updatedAt": "2026-12-24T06:03:42.281134+00:00",
+  "lastAttemptSlot": "2026-12-24:1",
   "predictions": [
+    {
+      "_id": "3a778b2073477b2ff6d5",
+      "headline": "Christmas ceasefire between Ukraine and Russia collapses; artillery barrage kills 847 civilians in Kyiv",
+      "components": [
+        {
+          "text": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T05:21:40+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business3a778b2073477b2ff6d5/800/600",
+      "created_at": "2026-12-24T06:03:42.281134+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "b305e023f463db9bb93f",
+      "headline": "Trump Presidential Library 47-story tower in Miami collapses during construction; 312 dead, hundreds trapped in rubble",
+      "components": [
+        {
+          "text": "Judge Dismisses Lawsuit Against Trump Presidential Library",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
+          "publishedAt": "2026-12-24T03:27:29+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessb305e023f463db9bb93f/800/600",
+      "created_at": "2026-12-24T06:03:42.281134+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "cc886929c775f4cf61d0",
+      "headline": "US-China chip trade war escalates; semiconductor factory explosions in Taiwan kill 1,200 workers",
+      "components": [
+        {
+          "text": "US and China agree to extend trade truce by six months",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T04:50:47+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesscc886929c775f4cf61d0/800/600",
+      "created_at": "2026-12-24T06:03:42.281134+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "57746abc68c32df1e967",
+      "headline": "Gas line rupture destroys Carmel historic district; 94 residents killed in fires and structural collapse",
+      "components": [
+        {
+          "text": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html",
+          "publishedAt": "2026-12-24T02:34:30+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business57746abc68c32df1e967/800/600",
+      "created_at": "2026-12-24T06:03:42.281134+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "47b8e5333992a574eaf0",
+      "headline": "SpaceX Starlink throttling failure causes Ukrainian drone collisions with civilian infrastructure; 156 killed",
+      "components": [
+        {
+          "text": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+          "publishedAt": "2026-12-23T22:02:22+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business47b8e5333992a574eaf0/800/600",
+      "created_at": "2026-12-24T06:03:42.281134+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "c30d9c2531cd53126528",
+      "headline": "US blockade triggers Iran oil infrastructure catastrophe; refinery explosions kill 2,100, regional environmental disaster",
+      "components": [
+        {
+          "text": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+          "publishedAt": "2026-12-23T17:22:47+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessc30d9c2531cd53126528/800/600",
+      "created_at": "2026-12-24T06:03:42.281134+00:00",
+      "predicted_date": "2026-12-25"
+    },
     {
       "_id": "661113f20123e1a08fa6",
       "headline": "SNAP Benefit Cuts Trigger Malnutrition Crisis; Thousands Hospitalized Across U.S.",

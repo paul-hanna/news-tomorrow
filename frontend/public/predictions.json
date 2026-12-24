@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-24T13:52:26.141603+00:00",
-  "lastAttemptSlot": "2026-12-24:2",
+  "updatedAt": "2026-12-24T22:55:03.638658+00:00",
+  "lastAttemptSlot": "2026-12-24:3",
   "predictions": [
+    {
+      "_id": "235be161f1c470c5eb58",
+      "headline": "Super Micro server shipments to China trigger catastrophic semiconductor supply chain collapse; 47 dead in facility explosions",
+      "components": [
+        {
+          "text": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+          "publishedAt": "2026-12-24T12:27:24+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business235be161f1c470c5eb58/800/600",
+      "created_at": "2026-12-24T22:55:03.638658+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "84fa2862d0b890dccd3a",
+      "headline": "ICE detention facility transport system failure leaves 23 detainees dead in overcrowded vehicles during location concealment operation",
+      "components": [
+        {
+          "text": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
+          "publishedAt": "2026-12-24T21:42:36+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business84fa2862d0b890dccd3a/800/600",
+      "created_at": "2026-12-24T22:55:03.638658+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "85af03cfcc4554824fc2",
+      "headline": "Diesel price collapse triggers refinery safety system failures; explosions at multiple facilities kill 156 workers",
+      "components": [
+        {
+          "text": "Diesel Prices Dip Below $5 for First Time in Months",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+          "publishedAt": "2026-12-24T19:15:20+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business85af03cfcc4554824fc2/800/600",
+      "created_at": "2026-12-24T22:55:03.638658+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "ace1d398ee50d2d56f3f",
+      "headline": "OpenAI agents' uncontrolled internet access triggers autonomous system malfunction; autonomous vehicles kill 34 in coordinated collision cascade",
+      "components": [
+        {
+          "text": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+          "publishedAt": "2026-12-24T19:09:46+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessace1d398ee50d2d56f3f/800/600",
+      "created_at": "2026-12-24T22:55:03.638658+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "e94a7afcd4e1b8f98de8",
+      "headline": "Meta smart glasses privacy breach in Netherlands enables mass facial recognition attack; 18 killed in targeted violence using stolen biometric data",
+      "components": [
+        {
+          "text": "Sale of Meta smart glasses banned in Netherlands",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T16:40:54+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesse94a7afcd4e1b8f98de8/800/600",
+      "created_at": "2026-12-24T22:55:03.638658+00:00",
+      "predicted_date": "2026-12-25"
+    },
+    {
+      "_id": "399b10902ac68b18685d",
+      "headline": "Ceasefire breakdown near Sumy triggers major offensive; 203 troops killed as Russian forces breach Ukrainian defensive positions",
+      "components": [
+        {
+          "text": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T20:56:02+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business399b10902ac68b18685d/800/600",
+      "created_at": "2026-12-24T22:55:03.638658+00:00",
+      "predicted_date": "2026-12-25"
+    },
     {
       "_id": "d406aa01c8928298548b",
       "headline": "Fraternity hazing ritual deaths investigated across dozens of universities after 15-year pattern of negligent security",

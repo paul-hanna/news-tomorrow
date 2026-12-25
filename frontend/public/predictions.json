@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-25T13:46:15.861905+00:00",
-  "lastAttemptSlot": "2026-12-25:2",
+  "updatedAt": "2026-12-25T22:54:38.389581+00:00",
+  "lastAttemptSlot": "2026-12-25:3",
   "predictions": [
+    {
+      "_id": "6de616e38ff8840d829f",
+      "headline": "Russia Resumes Strikes After Christmas Truce Collapse, Hundreds Killed in Kharkiv Apartment Complex Attack",
+      "components": [
+        {
+          "text": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T22:23:34+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business6de616e38ff8840d829f/800/600",
+      "created_at": "2026-12-25T22:54:38.389581+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "2458950607442973ea6b",
+      "headline": "AI System Malfunction During King Charles Address Triggers Palace Security Lockdown, Two Guards Critically Injured",
+      "components": [
+        {
+          "text": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+          "publishedAt": "2026-12-25T19:26:08+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business2458950607442973ea6b/800/600",
+      "created_at": "2026-12-25T22:54:38.389581+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "c214d5b9640cf981f116",
+      "headline": "Mar-a-Lago Security Breach Leaves Multiple Staff Members Injured in Confrontation",
+      "components": [
+        {
+          "text": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+          "publishedAt": "2026-12-25T19:21:28+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessc214d5b9640cf981f116/800/600",
+      "created_at": "2026-12-25T22:54:38.389581+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "04061a5e46a4738bb430",
+      "headline": "Iranian Drone Strike Destroys UAE AI Research Facility, Killing Dozens of Engineers and Scientists",
+      "components": [
+        {
+          "text": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+          "publishedAt": "2026-12-25T15:34:32+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business04061a5e46a4738bb430/800/600",
+      "created_at": "2026-12-25T22:54:38.389581+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "261757aeddd2586e2a64",
+      "headline": "Nvidia Chip Smuggling Operation Triggers Semiconductor Facility Explosion in China, Hundreds Casualties Reported",
+      "components": [
+        {
+          "text": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+          "publishedAt": "2026-12-25T20:18:49+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business261757aeddd2586e2a64/800/600",
+      "created_at": "2026-12-25T22:54:38.389581+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "3ec24658bfb2504d8541",
+      "headline": "Russian Cruise Missile Confirmed Strike on Helsinki Residential District Kills 47, Injures Over 200",
+      "components": [
+        {
+          "text": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "publishedAt": "2026-12-25T17:47:16+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business3ec24658bfb2504d8541/800/600",
+      "created_at": "2026-12-25T22:54:38.389581+00:00",
+      "predicted_date": "2026-12-26"
+    },
     {
       "_id": "6f0dee56bb923ee9b217",
       "headline": "Church nightclub fire during Rev. Guilherme Guimarães Peixoto's Saturday DJ set kills 47, injures dozens",

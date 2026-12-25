@@ -1,6 +1,6 @@
 // frontend/src/App.jsx
 import { useState, useEffect, useRef, useMemo, Suspense } from 'react'
-import { Canvas } from '@react-three/fiber'
+import { Canvas, invalidate, useFrame, useThree } from '@react-three/fiber'
 import { 
   Box, 
   Plane, 
@@ -11,30 +11,24 @@ import {
   ContactShadows,
   useGLTF
 } from '@react-three/drei'
-import { useFrame, useThree } from '@react-three/fiber'
-import { EffectComposer, Bloom, ToneMapping, Vignette } from '@react-three/postprocessing'
+import { distantGeometry } from './distantGeometry'
+import { createFrameBudget, pixelRatio } from './renderBudget'
 import * as THREE from 'three'
 import './App.css'
 
-// Add to your imports
-import { useLoader } from '@react-three/fiber'
-import { TextureLoader } from 'three'
-
-// Create an Image Display component
-function StockImage({ url, position, scale = 1 }) {
-    const texture = useLoader(TextureLoader, url || 'https://via.placeholder.com/800x600')
-    
-    return (
-        <Plane args={[3 * scale, 1.5 * scale]} position={position}>
-            <meshBasicMaterial map={texture} />
-        </Plane>
-    )
+const coarsePointer = window.matchMedia('(any-pointer: coarse)')
+function deviceRatio() {
+  return Math.min(window.devicePixelRatio || 1, coarsePointer.matches ? 1.25 : 1.5)
 }
 
 // Desktop pointer lock when available; drag/swipe look is always available.
 function Player({ movement }) {
-  const { camera, gl } = useThree()
+  const camera = useThree(state => state.camera)
+  const gl = useThree(state => state.gl)
   const keys = useRef(new Set())
+  const wasWalking = useRef(false)
+  const lookingUntil = useRef(0)
+  const budget = useMemo(createFrameBudget, [])
   const angles = useRef({ yaw: camera.rotation.y, pitch: camera.rotation.x })
 
   useEffect(() => {
@@ -46,11 +40,14 @@ function Player({ movement }) {
       state.yaw -= dx * sensitivity
       state.pitch = THREE.MathUtils.clamp(state.pitch - dy * sensitivity, -Math.PI / 2 + .03, Math.PI / 2 - .03)
       camera.rotation.set(state.pitch, state.yaw, 0, 'YXZ')
+      lookingUntil.current = performance.now() + 200
+      invalidate()
     }
     const down = e => {
       if (keyMap.has(e.key.toLowerCase())) {
         e.preventDefault()
         keys.current.add(e.key.toLowerCase())
+        invalidate()
       }
     }
     const up = e => keys.current.delete(e.key.toLowerCase())
@@ -81,6 +78,11 @@ function Player({ movement }) {
     const lockedLook = e => {
       if (document.pointerLockElement === canvas) look(e.movementX, e.movementY, .002)
     }
+    // The fish sway very slowly. While the viewer is standing still, only
+    // wake the canvas for that motion. Input always requests a frame at once.
+    const idle = setInterval(() => {
+      if (!document.hidden) invalidate()
+    }, 1000 / 15)
     window.addEventListener('keydown', down)
     window.addEventListener('keyup', up)
     window.addEventListener('blur', reset)
@@ -91,6 +93,7 @@ function Player({ movement }) {
     canvas.addEventListener('pointercancel', endPointer)
     canvas.addEventListener('lostpointercapture', endPointer)
     return () => {
+      clearInterval(idle)
       window.removeEventListener('keydown', down)
       window.removeEventListener('keyup', up)
       window.removeEventListener('blur', reset)
@@ -104,11 +107,21 @@ function Player({ movement }) {
     }
   }, [camera, gl, movement])
 
-  useFrame((_, delta) => {
+  useFrame(({ size, viewport, setDpr }, delta) => {
     const k = keys.current
     const x = Number(k.has('d') || k.has('arrowright')) - Number(k.has('a') || k.has('arrowleft')) + movement.current.x
     const z = Number(k.has('s') || k.has('arrowdown')) - Number(k.has('w') || k.has('arrowup')) + movement.current.y
-    const speed = 6 * Math.min(delta, .05) / Math.max(1, Math.hypot(x, z))
+    const walking = x !== 0 || z !== 0
+    const moving = walking || performance.now() < lookingUntil.current
+    if (moving) invalidate()
+    const level = budget(moving, delta)
+    const dpr = pixelRatio(size.width, size.height, deviceRatio(), level)
+    if (viewport.dpr !== dpr) setDpr(dpr)
+
+    // An idle interval can be much longer than the first key press.
+    const step = Math.min(delta, wasWalking.current ? .05 : 1 / 60)
+    wasWalking.current = walking
+    const speed = 6 * step / Math.max(1, Math.hypot(x, z))
     const yaw = angles.current.yaw
     camera.position.x = THREE.MathUtils.clamp(camera.position.x + (x * Math.cos(yaw) + z * Math.sin(yaw)) * speed, -18.5, 18.5)
     camera.position.z = THREE.MathUtils.clamp(camera.position.z + (-x * Math.sin(yaw) + z * Math.cos(yaw)) * speed, -28.5, 13.5)
@@ -130,6 +143,7 @@ function TouchMovement({ movement }) {
     const length = Math.max(1, Math.hypot(x, y))
     x /= length; y /= length
     movement.current = { x, y }
+    invalidate()
     setKnob({ x, y })
   }
   const stop = e => {
@@ -164,13 +178,15 @@ function LoadedStandingFish({ position, rotation = [0, 0, 0], scale = 1, species
   const phase = useRef(Math.random() * Math.PI * 2)
   const { scene } = useGLTF(FISH_URLS[species])
   const colorIndex = Math.abs(Math.round(position[0] * 13 + position[2] * 7)) % TIE_COLORS.length
-  const model = useMemo(() => {
+  const gl = useThree(state => state.gl)
+  const { model, body, near, far, tieMaterial } = useMemo(() => {
     const copy = scene.clone(true)
-    let tieMaterial
+    let tieMaterial, body
     copy.traverse((object) => {
       if (!object.isMesh) return
       object.castShadow = true
       object.receiveShadow = true
+      if (object.material?.name === 'Original scan') body = object
       if (object.material?.name === 'Corporate silk necktie') {
         if (!tieMaterial) {
           tieMaterial = object.material.clone()
@@ -179,19 +195,26 @@ function LoadedStandingFish({ position, rotation = [0, 0, 0], scale = 1, species
         object.material = tieMaterial
       }
     })
-    return copy
+    const near = body?.geometry
+    return { model: copy, body, near, far: near && distantGeometry(near), tieMaterial }
   }, [scene, colorIndex])
 
-  useEffect(() => () => {
-    const materials = new Set()
-    model.traverse((object) => {
-      if (object.isMesh && object.material?.name === 'Corporate silk necktie') materials.add(object.material)
-    })
-    materials.forEach(material => material.dispose())
-  }, [model])
+  useEffect(() => {
+    // Fish arrive asynchronously and are the only moving shadow casters.
+    // Their slight sway needs no continuous shadow updates.
+    gl.shadowMap.needsUpdate = true
+    invalidate()
+    return () => tieMaterial?.dispose()
+  }, [gl, tieMaterial])
 
-  useFrame(({ clock }) => {
+  useFrame(({ camera, clock }) => {
     if (!meshRef.current) return
+    if (body) {
+      // Hysteresis keeps the mesh from flickering at the transition.
+      const distance = camera.position.distanceToSquared(meshRef.current.position)
+      if (distance > 12 * 12) body.geometry = far
+      else if (distance < 11 * 11) body.geometry = near
+    }
     const time = clock.elapsedTime + phase.current
     meshRef.current.rotation.z = Math.sin(time * 0.5) * 0.02
     meshRef.current.position.y = position[1] + Math.sin(time * 0.3) * 0.02
@@ -241,13 +264,8 @@ function queueTexture(url, done) {
 
 // TV Screen Component 
 function TVScreen({ position, rotation, prediction, scale = 1 }) {
-  const scrollRef = useRef(0)
   const [imageTexture, setImageTexture] = useState(null)
-  
-  useFrame((state, delta) => {
-      scrollRef.current += delta * 0.3
-  })
-  
+
   // The headlines are independent of the stock images.
   useEffect(() => {
     setImageTexture(null)
@@ -288,15 +306,6 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
               <meshStandardMaterial color="#1a1a1a" metalness={0.7} roughness={0.3} />
           </Box>
           
-          {/* Screen background - black screen, pushed back */}
-          <Box args={[3.7 * scale, 2.2 * scale, 0.01]} position={[0, 0, 0.09]}>
-              <meshStandardMaterial 
-                  color="#000" 
-                  emissive="#000011"
-                  emissiveIntensity={0.1}
-              />
-          </Box>
-          
           {/* Stock Photo if available - spans full height below banner, on screen surface */}
           {imageTexture && (
               <Plane 
@@ -306,7 +315,6 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
               >
                   <meshBasicMaterial 
                       map={imageTexture} 
-                      toneMapped={false}
                       side={THREE.FrontSide}
                   />
               </Plane>
@@ -379,6 +387,19 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
 
 // Updated Lobby with Fish and Windows
 function Lobby({ predictions, movement }) {
+  const gl = useThree(state => state.gl)
+  useEffect(() => {
+    // Rebuild when the TV frames arrive or the GPU context is restored.
+    const refreshShadows = () => {
+      gl.shadowMap.autoUpdate = false
+      gl.shadowMap.needsUpdate = true
+      invalidate()
+    }
+    refreshShadows()
+    gl.domElement.addEventListener('webglcontextrestored', refreshShadows)
+    return () => gl.domElement.removeEventListener('webglcontextrestored', refreshShadows)
+  }, [gl, predictions.length])
+
   return (
     <>
       {/* External World - ADD THIS */}
@@ -418,29 +439,11 @@ function Lobby({ predictions, movement }) {
           shadow-camera-bottom={-20}
       />
       
-      {/* Fill lights for realism */}
-      <pointLight position={[-10, 6, 10]} intensity={0.6} color="#fff8e1" castShadow />
-      <pointLight position={[10, 6, 10]} intensity={0.6} color="#fff8e1" castShadow />
-      <pointLight position={[0, 6, -20]} intensity={0.8} color="#ffffff" castShadow />
-      
-      {/* Subtle rim lighting */}
-      <spotLight 
-          position={[-20, 8, 0]} 
-          angle={0.3} 
-          penumbra={0.5} 
-          intensity={0.4} 
-          color="#e3f2fd"
-          castShadow
-      />
-      <spotLight 
-          position={[20, 8, 0]} 
-          angle={0.3} 
-          penumbra={0.5} 
-          intensity={0.4} 
-          color="#e3f2fd"
-          castShadow
-      />
-      
+      {/* The fill lights contribute to the room without cube shadow maps. */}
+      <pointLight position={[-10, 6, 10]} intensity={0.6} color="#fff8e1" />
+      <pointLight position={[10, 6, 10]} intensity={0.6} color="#fff8e1" />
+      <pointLight position={[0, 6, -20]} intensity={0.8} color="#ffffff" />
+
       {/* Floor - realistic polished surface */}
       <Plane 
         args={[40, 45]} 
@@ -482,11 +485,10 @@ function Lobby({ predictions, movement }) {
               roughness={0.2}
             />
           </Cylinder>
-          <pointLight position={[0, -0.05, 0]} intensity={0.8} color="#ffffff" />
         </group>
       ))}
       
-      {/* Solid Walls with Windows */}
+      {/* Backed by opaque walls, these panes need reflections but no refraction pass. */}
       {/* Back Wall - with windows */}
       <Box args={[40, 8, 0.3]} position={[0, 4, -30]} receiveShadow castShadow>
         <meshStandardMaterial 
@@ -505,16 +507,7 @@ function Lobby({ predictions, movement }) {
           </Box>
           {/* Window glass */}
           <Box args={[4.5, 3, 0.05]} position={[0, 0, 0.03]}>
-            <meshPhysicalMaterial 
-              color="#87CEEB"
-              transmission={0.7}
-              thickness={0.1}
-              roughness={0.1}
-              metalness={0.0}
-              ior={1.5}
-              clearcoat={1.0}
-              clearcoatRoughness={0.1}
-            />
+            <meshStandardMaterial color="#92afc4" roughness={0.2} metalness={0.15} />
           </Box>
           {/* Window mullions */}
           <Box args={[0.1, 3, 0.08]} position={[0, 0, 0.05]} castShadow>
@@ -544,16 +537,7 @@ function Lobby({ predictions, movement }) {
           </Box>
           {/* Window glass */}
           <Box args={[0.05, 3, 4.5]} rotation={[0, Math.PI / 2, 0]} position={[0.03, 0, 0]}>
-            <meshPhysicalMaterial 
-              color="#87CEEB"
-              transmission={0.7}
-              thickness={0.1}
-              roughness={0.1}
-              metalness={0.0}
-              ior={1.5}
-              clearcoat={1.0}
-              clearcoatRoughness={0.1}
-            />
+            <meshStandardMaterial color="#92afc4" roughness={0.2} metalness={0.15} />
           </Box>
           {/* Window mullions */}
           <Box args={[0.08, 3, 0.1]} rotation={[0, Math.PI / 2, 0]} position={[0.05, 0, 0]} castShadow>
@@ -583,16 +567,7 @@ function Lobby({ predictions, movement }) {
           </Box>
           {/* Window glass */}
           <Box args={[0.05, 3, 4.5]} rotation={[0, -Math.PI / 2, 0]} position={[-0.03, 0, 0]}>
-            <meshPhysicalMaterial 
-              color="#87CEEB"
-              transmission={0.7}
-              thickness={0.1}
-              roughness={0.1}
-              metalness={0.0}
-              ior={1.5}
-              clearcoat={1.0}
-              clearcoatRoughness={0.1}
-            />
+            <meshStandardMaterial color="#92afc4" roughness={0.2} metalness={0.15} />
           </Box>
           {/* Window mullions */}
           <Box args={[0.08, 3, 0.1]} rotation={[0, -Math.PI / 2, 0]} position={[-0.05, 0, 0]} castShadow>
@@ -622,16 +597,7 @@ function Lobby({ predictions, movement }) {
           </Box>
           {/* Window glass */}
           <Box args={[4.5, 3, 0.05]} position={[0, 0, -0.03]}>
-            <meshPhysicalMaterial 
-              color="#87CEEB"
-              transmission={0.7}
-              thickness={0.1}
-              roughness={0.1}
-              metalness={0.0}
-              ior={1.5}
-              clearcoat={1.0}
-              clearcoatRoughness={0.1}
-            />
+            <meshStandardMaterial color="#92afc4" roughness={0.2} metalness={0.15} />
           </Box>
           {/* Window mullions */}
           <Box args={[0.1, 3, 0.08]} position={[0, 0, -0.05]} castShadow>
@@ -709,25 +675,20 @@ function Lobby({ predictions, movement }) {
         />
       </Box>
       
-      {/* TVs - keep existing */}
-      {predictions.slice(0, 12).map((pred, index) => (
-        <TVScreen
-          key={`left-${index}`}
-          position={[-14.7, 2.0 + (index % 2) * 2.8, -20 + (Math.floor(index / 2) * 7.5)]}
-          rotation={[0, Math.PI / 2, 0]}
-          prediction={pred}
-        />
-      ))}
-      
-      {predictions.slice(12, 24).map((pred, index) => (
-        <TVScreen
-          key={`right-${index}`}
-          position={[14.7, 2.0 + (index % 2) * 2.8, -20 + (Math.floor(index / 2) * 7.5)]}
-          rotation={[0, -Math.PI / 2, 0]}
-          prediction={pred}
-        />
-      ))}
-      
+      {/* Keep each screen and its texture mounted as stories move between walls. */}
+      {predictions.map((pred, index) => {
+        const side = index < 12 ? -1 : 1
+        const slot = index % 12
+        return (
+          <TVScreen
+            key={pred._id}
+            position={[side * 14.7, 2 + (slot % 2) * 2.8, -20 + Math.floor(slot / 2) * 7.5]}
+            rotation={[0, -side * Math.PI / 2, 0]}
+            prediction={pred}
+          />
+        )
+      })}
+
       {/* Central screen - more realistic */}
       <Box args={[12, 7, 0.5]} position={[0, 4, -29.5]} castShadow receiveShadow>
         <meshStandardMaterial 
@@ -953,7 +914,7 @@ function Lobby({ predictions, movement }) {
           {/* Leaves - multiple spheres */}
           {Array.from({ length: 8 }).map((_, j) => {
             const angle = (j / 8) * Math.PI * 2
-            const radius = 0.4 + Math.random() * 0.2
+            const radius = 0.5 + Math.sin(i * 31 + j * 17) * 0.1
             const height = 2.0 + (j % 3) * 0.4
             return (
               <Sphere key={`leaf-${j}`} args={[0.15, 8, 8]} position={[
@@ -1175,30 +1136,29 @@ function Lobby({ predictions, movement }) {
         </group>
       ))}
       
-      {/* Contact shadows for better grounding */}
-      <ContactShadows 
-        position={[0, 0.01, 0]} 
-        opacity={0.3} 
-        scale={100} 
-        blur={2} 
-        far={10}
-      />
-      
+      <Suspense fallback={null}><FloorShadows /></Suspense>
       <Player movement={movement} />
     </>
   )
 }
 
-// Keep rest of App component exactly as you have it
-// Update your App component to remove all UI text:
+// Bake once after the three preloaded models have arrived, so the contact
+// shadows include the fish. These use the same loader cache as StandingFish.
+function FloorShadows() {
+  useGLTF(FISH_URLS[0])
+  useGLTF(FISH_URLS[1])
+  useGLTF(FISH_URLS[2])
+  return <ContactShadows frames={1} position={[0, 0.01, 0]} opacity={0.3} scale={100} blur={2} far={10} />
+}
 
 function App() {
   const [predictions, setPredictions] = useState([])
   const movement = useRef({ x: 0, y: 0 })
-  const touchDevice = window.matchMedia('(any-pointer: coarse)').matches
+  const initialDpr = pixelRatio(window.innerWidth, window.innerHeight, deviceRatio())
 
   useEffect(() => {
     let active = true
+    let lastUpdate
     const controller = new AbortController()
     const refresh = async () => {
       try {
@@ -1208,7 +1168,10 @@ function App() {
         if (!response.ok) throw new Error('Transmission unavailable')
         const data = await response.json()
         if (!Array.isArray(data.predictions)) throw new Error('Invalid transmission')
-        if (active) setPredictions(data.predictions.slice(0, 24))
+        if (active && (!data.updatedAt || data.updatedAt !== lastUpdate)) {
+          lastUpdate = data.updatedAt
+          setPredictions(data.predictions.slice(0, 24))
+        }
       } catch (error) {
         if (error.name !== 'AbortError') console.warn('Could not refresh transmission')
       }
@@ -1248,42 +1211,28 @@ function App() {
       />
       
       <Canvas
-        dpr={touchDevice ? [1, 1.25] : undefined}
+        frameloop="demand"
+        dpr={initialDpr}
         camera={{ 
           fov: 75, 
           position: [0, 1.7, 15]
         }}
-        shadows
+        shadows={{ type: THREE.PCFSoftShadowMap, autoUpdate: false }}
         gl={{ 
           antialias: true,
-          toneMapping: THREE.ACESFilmicToneMapping,
+          toneMapping: THREE.AgXToneMapping,
           toneMappingExposure: 1.0,
           outputColorSpace: THREE.SRGBColorSpace
         }}
         style={{ background: '#000000' }}
         onCreated={({ scene, gl }) => {
+          gl.shadowMap.needsUpdate = true
           scene.background = new THREE.Color('#000000')
           gl.setClearColor('#000000', 1)
         }}
       >
-        {/* Fog removed for indoor environment */}
-        
-        {/* Environment for realistic reflections - using softer preset */}
         <Suspense fallback={null}><Environment preset="apartment" /></Suspense>
-        
         <Lobby predictions={predictions} movement={movement} />
-        
-        {/* Post-processing effects - reduced for clarity */}
-        <EffectComposer>
-          <Bloom 
-            intensity={0.2} 
-            luminanceThreshold={0.95} 
-            luminanceSmoothing={0.95}
-            height={300}
-          />
-          <ToneMapping />
-          <Vignette eskil={false} offset={0.1} darkness={0.3} />
-        </EffectComposer>
       </Canvas>
       <TouchMovement movement={movement} />
     </div>

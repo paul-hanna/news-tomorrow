@@ -21,6 +21,15 @@ body {
   position: relative;
 }
 
+/* Preserve the soft vignette without a full-screen WebGL pass. */
+.app::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse farthest-corner, transparent 28%, rgba(0, 0, 0, .023) 62%, rgba(0, 0, 0, .09));
+}
+
 .instructions {
   position: absolute;
   top: 20px;

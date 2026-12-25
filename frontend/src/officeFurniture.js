@@ -9,8 +9,8 @@ export function furnish({ add, at, box, drum }) {
     drum('brass', x, .11, z, .23, .06, .3)
     drum('brass', x, .93, z, .036, 1.69)
     drum('black', x, 1.72, z, .12, .16)
-    drum('brass', x, 1.82, z, .23, .11, .13)
-    add('light', new SphereGeometry(.35, 20, 12), x, 2.125, z)
+    drum('brass', x, 1.82, z, .205, .11, .13, 28)
+    add('opal', new SphereGeometry(.35, 28, 16), x, 2.17, z)
     shadows.push([x, z, .65, .65])
   }
 
@@ -125,8 +125,8 @@ export function furnish({ add, at, box, drum }) {
     box('plaster', 0, 1.25, 0, 7.97, .152, 1.59, .068)
     box('brass', 0, 1.285, .796, 7.83, .022, .008)
     for (const i of [-1, 1]) {
-      drum('brass', i * 3.37, 1.365, 0, .18, .075, .207)
-      add('light', new SphereGeometry(.226, 18, 10), i * 3.37, 1.58, 0)
+      drum('brass', i * 2.65, 1.365, 0, .18, .075, .207)
+      add('opal', new SphereGeometry(.226, 20, 12), i * 2.65, 1.58, 0)
     }
     gazette(-1.74, 1.328, .21, -.08)
     drum('black', 0, 1.346, .439, .126, .04)

@@ -1,4 +1,5 @@
 import * as T from 'three'
+import { clockFaces } from './officeClocks.js'
 import { officeKit } from './officeKit.js'
 import { carpetMap, ceilingMap } from './officeMaterials.js'
 import { officePlants } from './officePlants.js'
@@ -20,11 +21,11 @@ export const staff = [
   [2, 1.71, -3.6, .23, 1.06], [1, -2.22, -6.03, 2.72, .94],
   [0, 6.68, -6.6, 1.1, 1], [2, -10.35, -8.12, -1.64, 1.03],
   [1, 10.31, -11.82, 1.15, .98], [0, -6.15, -12.22, -.28, .94],
-  [2, 2.06, -11.87, -2.19, 1.05], [1, -1.52, -14.67, -2.92, 1],
+  [2, 2.81, -11.87, -2.19, 1.05], [1, -2.97, -15.86, -2.92, 1],
   [0, -9.93, -15.09, -1.1, 1.04], [2, 8.84, -16.56, 1.95, .98],
   [1, -4.3, -17.68, 1.34, .98], [0, 4.47, -18.51, -.89, 1.03],
   [2, -8.13, -21.25, -2.52, 1.04], [1, 9.56, -21.18, .12, .94],
-  [0, -2.54, -21.89, .2, 1.1], [2, 2.53, -21.9, -.27, .99]
+  [0, -3.68, -21.89, .2, 1.1], [2, 3.68, -21.9, -.27, .99]
 ]
 
 const plants = [-1, 1].flatMap(s => [
@@ -94,6 +95,11 @@ function architecture({ box, at, add }, shadows) {
         for (let i = -12; i <= 12; i++) box('lacquer', i * .184, 3.39, .067, .076, 6.29, .15)
         return
       }
+      const face = new T.PlaneGeometry(1.32, 1.65)
+      const uv = face.attributes.uv
+      const zone = 1 - Math.round(x / 5.2)
+      for (let i = 0; i < uv.count; i++) uv.setX(i, (zone + uv.getX(i)) / 3)
+      add('clocks', face, 0, 5.13, .078)
       box('brass', 0, 1.887, .055, 3.22, 3.774, .223)
       box('black', 0, 1.796, .141, 2.979, 3.592, .139)
       for (const j of [-1, 1]) {
@@ -112,7 +118,8 @@ function architecture({ box, at, add }, shadows) {
 }
 
 export function createOffice() {
-  const kit = officeKit()
+  const clocks = clockFaces()
+  const kit = officeKit(clocks)
   const shadows = furnish(kit)
   architecture(kit, shadows)
   const group = kit.finish()
@@ -130,7 +137,7 @@ export function createOffice() {
   ceiling.rotation.x = half
   ceiling.position.set(0, 6.84, -4.5)
   group.add(floor, ceiling)
-  return group
+  return { group, clocks }
 }
 
 export function disposeOffice(group) {

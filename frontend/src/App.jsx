@@ -380,9 +380,22 @@ function TVScreen({ position, rotation, prediction, scale = 1 }) {
 }
 
 function OfficeInterior() {
-  const room = useMemo(createOffice, [])
-  useEffect(() => () => disposeOffice(room), [room])
-  return <primitive object={room} />
+  const { group, clocks } = useMemo(createOffice, [])
+  useEffect(() => {
+    let timer
+    const tick = () => {
+      const now = new Date()
+      clocks.paint(now)
+      invalidate()
+      timer = setTimeout(tick, 60000 - now.getTime() % 60000)
+    }
+    timer = setTimeout(tick, 60000 - Date.now() % 60000)
+    return () => {
+      clearTimeout(timer)
+      disposeOffice(group)
+    }
+  }, [group, clocks])
+  return <primitive object={group} />
 }
 
 function Lobby({ predictions, movement }) {

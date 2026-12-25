@@ -4,13 +4,14 @@ import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js
 import { walnutMap, newsprintMap, terminalMap } from './officeMaterials.js'
 import { skylineTexture } from './officeSkyline.js'
 
-export function officeKit() {
+export function officeKit(clocks) {
   const painted = (color, roughness = .7, metalness = 0, map = null) =>
     new T.MeshStandardMaterial({ color, roughness, metalness, map })
   const flat = (color, map = null) => new T.MeshBasicMaterial({ color, map, toneMapped: false })
   const materials = {
     walnut: painted('#ffffff', .51, 0, walnutMap()),
     lacquer: painted('#432519', .28),
+    clocks: new T.MeshBasicMaterial({ map: clocks.texture, alphaTest: .45, toneMapped: false }),
     black: painted('#181b1b', .47, .17),
     liner: painted('#26231e', .85),
     brass: painted('#d7aa69', .32, .68),
@@ -25,6 +26,10 @@ export function officeKit() {
     newsprint: painted('#ffffff', .93, 0, newsprintMap()),
     crt: flat('#ffffff', terminalMap()),
     city: flat('#ffffff', skylineTexture()),
+    opal: new T.MeshStandardMaterial({
+      color: '#fff6da', emissive: '#ffd497', emissiveIntensity: 1.65,
+      roughness: .4, toneMapped: false
+    }),
     amber: flat('#ffbe69'),
     light: flat('#fff2ce'),
     tally: flat('#ff5b33')

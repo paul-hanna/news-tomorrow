@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-25T05:59:38.523194+00:00",
-  "lastAttemptSlot": "2026-12-25:0",
+  "updatedAt": "2026-12-25T13:46:15.861905+00:00",
+  "lastAttemptSlot": "2026-12-25:2",
   "predictions": [
+    {
+      "_id": "6f0dee56bb923ee9b217",
+      "headline": "Church nightclub fire during Rev. Guilherme Guimarães Peixoto's Saturday DJ set kills 47, injures dozens",
+      "components": [
+        {
+          "text": "The Priest Who Became a D.J.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
+          "publishedAt": "2026-12-25T10:00:11+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business6f0dee56bb923ee9b217/800/600",
+      "created_at": "2026-12-25T13:46:15.861905+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "ebb32bad9b5a871e1c19",
+      "headline": "Stadium structural collapse during 2026 championship playoff kills 312 spectators",
+      "components": [
+        {
+          "text": "Counting Down the Biggest Sports Stories of 2026",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/us/counting-down-the-biggest-sports-stories-of-2026.html",
+          "publishedAt": "2026-12-25T11:00:12+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessebb32bad9b5a871e1c19/800/600",
+      "created_at": "2026-12-25T13:46:15.861905+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "d27c7b436dfadc234324",
+      "headline": "McCain Foods processing plant explosion in legal dispute kills 89 workers, destroys facility",
+      "components": [
+        {
+          "text": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+          "publishedAt": "2026-12-25T10:01:22+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd27c7b436dfadc234324/800/600",
+      "created_at": "2026-12-25T13:46:15.861905+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "fdbb3b739ca120ec4338",
+      "headline": "U.S.-China chip war escalates into cyberattack on power grid; 156 killed in cascading blackout",
+      "components": [
+        {
+          "text": "China threatens reprisals as Trump says he'll sign chip controls law",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T12:50:42+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessfdbb3b739ca120ec4338/800/600",
+      "created_at": "2026-12-25T13:46:15.861905+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "cdc78566b3ed7c8d2052",
+      "headline": "Russian sabotage of German transport infrastructure kills 203 in train collision, pipeline rupture",
+      "components": [
+        {
+          "text": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+          "publishedAt": "2026-12-25T10:00:54+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesscdc78566b3ed7c8d2052/800/600",
+      "created_at": "2026-12-25T13:46:15.861905+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "5d67776396db7a8c2580",
+      "headline": "U.S. military base ammunition depot explosion in Japan kills 94 service members, 67 civilians",
+      "components": [
+        {
+          "text": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+          "publishedAt": "2026-12-25T06:48:42+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business5d67776396db7a8c2580/800/600",
+      "created_at": "2026-12-25T13:46:15.861905+00:00",
+      "predicted_date": "2026-12-26"
+    },
     {
       "_id": "cfb8b25abfb548ce0e04",
       "headline": "Sabotaged Taiwan semiconductor supply chain kills 847 workers in facility explosions across Taipei and Kaohsiung",

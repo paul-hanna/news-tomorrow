@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-24T22:55:03.638658+00:00",
-  "lastAttemptSlot": "2026-12-24:3",
+  "updatedAt": "2026-12-25T05:59:38.523194+00:00",
+  "lastAttemptSlot": "2026-12-25:0",
   "predictions": [
+    {
+      "_id": "cfb8b25abfb548ce0e04",
+      "headline": "Sabotaged Taiwan semiconductor supply chain kills 847 workers in facility explosions across Taipei and Kaohsiung",
+      "components": [
+        {
+          "text": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+          "publishedAt": "2026-12-25T05:01:20+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesscfb8b25abfb548ce0e04/800/600",
+      "created_at": "2026-12-25T05:59:38.523194+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "058a522a4e7a0e476d71",
+      "headline": "Russia breaks Ukraine ceasefire with dawn missile strikes on Kyiv; 312 killed in residential districts",
+      "components": [
+        {
+          "text": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T05:56:40+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business058a522a4e7a0e476d71/800/600",
+      "created_at": "2026-12-25T05:59:38.523194+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "90f7f669ac069b87ad1e",
+      "headline": "AI chip export restrictions trigger retaliatory cyberattack on US power grid; 156 dead in hospital failures",
+      "components": [
+        {
+          "text": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+          "publishedAt": "2026-12-24T23:34:00+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business90f7f669ac069b87ad1e/800/600",
+      "created_at": "2026-12-25T05:59:38.523194+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "06592a0a7ccb68a10044",
+      "headline": "Deportation flights to unstable regions crash and strand migrants; 429 casualties across four incidents",
+      "components": [
+        {
+          "text": "How Trump Found a U.N. Partner for His Deportation Campaign",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+          "publishedAt": "2026-12-24T23:06:11+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business06592a0a7ccb68a10044/800/600",
+      "created_at": "2026-12-25T05:59:38.523194+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "bb386b96027b404c7c04",
+      "headline": "Series of coordinated explosions across Serbian infrastructure kills 203; NATO convoys targeted in Balkans",
+      "components": [
+        {
+          "text": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+          "publishedAt": "2026-12-25T05:01:28+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessbb386b96027b404c7c04/800/600",
+      "created_at": "2026-12-25T05:59:38.523194+00:00",
+      "predicted_date": "2026-12-26"
+    },
+    {
+      "_id": "890043d641cf4e013782",
+      "headline": "Christmas Eve storm system spawns tornadoes across Connecticut and coastal US; 94 dead, hundreds injured",
+      "components": [
+        {
+          "text": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T01:21:15+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business890043d641cf4e013782/800/600",
+      "created_at": "2026-12-25T05:59:38.523194+00:00",
+      "predicted_date": "2026-12-26"
+    },
     {
       "_id": "235be161f1c470c5eb58",
       "headline": "Super Micro server shipments to China trigger catastrophic semiconductor supply chain collapse; 47 dead in facility explosions",

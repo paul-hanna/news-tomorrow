@@ -1148,7 +1148,7 @@ function FloorShadows() {
   useGLTF(FISH_URLS[0])
   useGLTF(FISH_URLS[1])
   useGLTF(FISH_URLS[2])
-  return <ContactShadows frames={1} position={[0, 0.01, 0]} opacity={0.3} scale={100} blur={2} far={10} />
+  return <ContactShadows frames={1} position={[0, 0.01, 0]} opacity={0.2} scale={100} blur={2} far={3} />
 }
 
 function App() {
@@ -1228,7 +1228,8 @@ function App() {
         onCreated={({ scene, gl }) => {
           gl.shadowMap.needsUpdate = true
           scene.background = new THREE.Color('#000000')
-          gl.setClearColor('#000000', 1)
+          // Only the shadow texture clears to transparent. The room uses scene.background.
+          gl.setClearColor('#000000', 0)
         }}
       >
         <Suspense fallback={null}><Environment preset="apartment" /></Suspense>

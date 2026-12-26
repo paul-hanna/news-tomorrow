@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-25T22:54:38.389581+00:00",
-  "lastAttemptSlot": "2026-12-25:3",
+  "updatedAt": "2026-12-26T05:52:42.174603+00:00",
+  "lastAttemptSlot": "2026-12-26:0",
   "predictions": [
+    {
+      "_id": "a78a21eb5ee187e0ec8e",
+      "headline": "Structural collapse of reopened French village bar kills 14 patrons and injures dozens",
+      "components": [
+        {
+          "text": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+          "publishedAt": "2026-12-26T05:01:08+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessa78a21eb5ee187e0ec8e/800/600",
+      "created_at": "2026-12-26T05:52:42.174603+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "5b49c198c0074756804f",
+      "headline": "AI voice synthesis malfunction during German dubbing session causes fatal electrocution of multiple actors",
+      "components": [
+        {
+          "text": "German voice actors who fear being dubbed out of existence by AI",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T00:15:05+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business5b49c198c0074756804f/800/600",
+      "created_at": "2026-12-26T05:52:42.174603+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "f9309044c7d458cd7e5c",
+      "headline": "Renewed Russian missile barrage on Kyiv after cease-fire ends kills hundreds, destroys residential buildings",
+      "components": [
+        {
+          "text": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "publishedAt": "2026-12-26T02:52:16+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf9309044c7d458cd7e5c/800/600",
+      "created_at": "2026-12-26T05:52:42.174603+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "39c7dba138715eac3b2d",
+      "headline": "Severe northeast storm causes widespread power grid failure; freezing temperatures kill hundreds without shelter or heat",
+      "components": [
+        {
+          "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T21:15:05+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business39c7dba138715eac3b2d/800/600",
+      "created_at": "2026-12-26T05:52:42.174603+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "5eb6513e50649b2a8871",
+      "headline": "Overcrowded multigenerational housing fire in major US city kills 47 residents trapped in inadequate structures",
+      "components": [
+        {
+          "text": "High Housing Costs Are Giving Rise to Multigenerational Living",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+          "publishedAt": "2026-12-25T21:05:57+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business5eb6513e50649b2a8871/800/600",
+      "created_at": "2026-12-26T05:52:42.174603+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "44ae6a6d791028938929",
+      "headline": "Google Gemini agent malfunction corrupts critical infrastructure control systems; power plant failures kill 23 workers",
+      "components": [
+        {
+          "text": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
+          "publishedAt": "2026-12-23T20:11:55+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business44ae6a6d791028938929/800/600",
+      "created_at": "2026-12-26T05:52:42.174603+00:00",
+      "predicted_date": "2026-12-27"
+    },
     {
       "_id": "6de616e38ff8840d829f",
       "headline": "Russia Resumes Strikes After Christmas Truce Collapse, Hundreds Killed in Kharkiv Apartment Complex Attack",

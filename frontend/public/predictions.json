@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-26T05:52:42.174603+00:00",
-  "lastAttemptSlot": "2026-12-26:0",
+  "updatedAt": "2026-12-26T13:01:54.860529+00:00",
+  "lastAttemptSlot": "2026-12-26:2",
   "predictions": [
+    {
+      "_id": "dad9c18ce40315c6c651",
+      "headline": "Economic Policy Clash Triggers Stock Market Collapse, Killing 47 in Trading Floor Stampede",
+      "components": [
+        {
+          "text": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+          "publishedAt": "2026-12-26T10:01:28+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessdad9c18ce40315c6c651/800/600",
+      "created_at": "2026-12-26T13:01:54.860529+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "51237158b3336dc62097",
+      "headline": "F.B.I. Genealogy Database Breach Exposes Millions; Contaminated DNA Samples Kill 12 in Lab Accident",
+      "components": [
+        {
+          "text": "People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/us/fbi-dna-idaho-kohberger.html",
+          "publishedAt": "2026-12-26T10:01:49+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business51237158b3336dc62097/800/600",
+      "created_at": "2026-12-26T13:01:54.860529+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "975913d68c5a4c9ac78a",
+      "headline": "Pickleball Facility Structural Failures Kill 34 as Courts Collapse Across Multiple States",
+      "components": [
+        {
+          "text": "Do We Really Need All Those Pickleball Courts?",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
+          "publishedAt": "2026-12-26T10:01:07+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business975913d68c5a4c9ac78a/800/600",
+      "created_at": "2026-12-26T13:01:54.860529+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "77dbd641ffdcae17307c",
+      "headline": "House Floor Confrontation Escalates into Violence; 8 Lawmakers and Staff Killed in Capitol Riot",
+      "components": [
+        {
+          "text": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+          "publishedAt": "2026-12-26T10:01:40+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business77dbd641ffdcae17307c/800/600",
+      "created_at": "2026-12-26T13:01:54.860529+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "8578c0299b5e99c83d9e",
+      "headline": "Boko Haram Assault on Chad Military Convoy Kills 156 Soldiers Near Niger Border",
+      "components": [
+        {
+          "text": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T08:34:20+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business8578c0299b5e99c83d9e/800/600",
+      "created_at": "2026-12-26T13:01:54.860529+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "71015b356ec549d60f62",
+      "headline": "Tel Aviv Netanyahu Rally Erupts in Mass Violence; 43 Dead in Clashes Between Protesters and Police",
+      "components": [
+        {
+          "text": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+          "publishedAt": "2026-12-26T11:49:48+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business71015b356ec549d60f62/800/600",
+      "created_at": "2026-12-26T13:01:54.860529+00:00",
+      "predicted_date": "2026-12-27"
+    },
     {
       "_id": "a78a21eb5ee187e0ec8e",
       "headline": "Structural collapse of reopened French village bar kills 14 patrons and injures dozens",

@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-26T13:01:54.860529+00:00",
-  "lastAttemptSlot": "2026-12-26:2",
+  "updatedAt": "2026-12-26T21:49:37.936333+00:00",
+  "lastAttemptSlot": "2026-12-26:3",
   "predictions": [
+    {
+      "_id": "57d11c1af0d51aa58682",
+      "headline": "Federal agents executing search warrants in Omar immigration probe kill three civilians in mistaken raid on Virginia residence",
+      "components": [
+        {
+          "text": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
+          "publishedAt": "2026-12-26T20:06:22+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business57d11c1af0d51aa58682/800/600",
+      "created_at": "2026-12-26T21:49:37.936333+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "63c29e0362e74e0a9872",
+      "headline": "Structural collapse at UK shopping centers during Boxing Day sales crushes dozens of shoppers",
+      "components": [
+        {
+          "text": "Boxing Day sales footfall down 11% year on year",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T18:08:04+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business63c29e0362e74e0a9872/800/600",
+      "created_at": "2026-12-26T21:49:37.936333+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "0f3456759c2d0d6de555",
+      "headline": "Stick-shift transmission failure causes multi-vehicle highway pileup, 14 killed",
+      "components": [
+        {
+          "text": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+          "publishedAt": "2026-12-26T10:00:09+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business0f3456759c2d0d6de555/800/600",
+      "created_at": "2026-12-26T21:49:37.936333+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "b7be7ee8b949cc38e2d9",
+      "headline": "Counterfeit Christmas present contains toxic materials, hospitalizes dozens across UK",
+      "components": [
+        {
+          "text": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T09:50:53+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessb7be7ee8b949cc38e2d9/800/600",
+      "created_at": "2026-12-26T21:49:37.936333+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "09ad1fde821312f66bc0",
+      "headline": "Israeli air strike on Hezbollah command center kills 47 civilians in nearby residential area",
+      "components": [
+        {
+          "text": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T21:38:10+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business09ad1fde821312f66bc0/800/600",
+      "created_at": "2026-12-26T21:49:37.936333+00:00",
+      "predicted_date": "2026-12-27"
+    },
+    {
+      "_id": "db3c449d1ab8f5c63c34",
+      "headline": "Kataib Hezbollah missile strike on U.S. Embassy in Baghdad kills 23 American personnel and Iraqi staff",
+      "components": [
+        {
+          "text": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+          "publishedAt": "2026-12-26T18:51:15+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessdb3c449d1ab8f5c63c34/800/600",
+      "created_at": "2026-12-26T21:49:37.936333+00:00",
+      "predicted_date": "2026-12-27"
+    },
     {
       "_id": "dad9c18ce40315c6c651",
       "headline": "Economic Policy Clash Triggers Stock Market Collapse, Killing 47 in Trading Floor Stampede",

@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-27T05:45:27.877889+00:00",
-  "lastAttemptSlot": "2026-12-27:2",
+  "updatedAt": "2026-12-27T22:16:25.079739+00:00",
+  "lastAttemptSlot": "2026-12-27:3",
   "predictions": [
+    {
+      "_id": "e7d7f0bb4a181ecf4a9b",
+      "headline": "Ukrainian drone strike on Russian logistics hub in Mali kills 47 soldiers, destroys ammunition depot",
+      "components": [
+        {
+          "text": "How Ukraine Is Fighting Russia Around the World",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+          "publishedAt": "2026-12-27T10:01:00+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesse7d7f0bb4a181ecf4a9b/800/600",
+      "created_at": "2026-12-27T22:16:25.079739+00:00",
+      "predicted_date": "2026-12-28"
+    },
+    {
+      "_id": "1e38b4b480b7ddfe1ae1",
+      "headline": "U.S. military strike on Cuban airfield kills 12 civilians, damages regional infrastructure",
+      "components": [
+        {
+          "text": "Lawmakers Warn Trump Against Military Action in Cuba",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+          "publishedAt": "2026-12-27T21:29:11+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business1e38b4b480b7ddfe1ae1/800/600",
+      "created_at": "2026-12-27T22:16:25.079739+00:00",
+      "predicted_date": "2026-12-28"
+    },
+    {
+      "_id": "4df61726d5c58a7cc0e0",
+      "headline": "Theranos headquarters fire kills 8 workers as evidence archives destroyed in blaze",
+      "components": [
+        {
+          "text": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+          "publishedAt": "2026-12-27T19:07:38+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business4df61726d5c58a7cc0e0/800/600",
+      "created_at": "2026-12-27T22:16:25.079739+00:00",
+      "predicted_date": "2026-12-28"
+    },
+    {
+      "_id": "53e760bbb8a916f54178",
+      "headline": "AI chip export facility explosion kills 34 workers after safety regulations abandoned",
+      "components": [
+        {
+          "text": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T22:12:03+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business53e760bbb8a916f54178/800/600",
+      "created_at": "2026-12-27T22:16:25.079739+00:00",
+      "predicted_date": "2026-12-28"
+    },
+    {
+      "_id": "fa03a4dc7b01274e1c8b",
+      "headline": "Belgrade election rally stampede kills 19 people as crowd barriers collapse",
+      "components": [
+        {
+          "text": "Serbia's student-led movement declares victory in presidential election",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T21:08:48+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessfa03a4dc7b01274e1c8b/800/600",
+      "created_at": "2026-12-27T22:16:25.079739+00:00",
+      "predicted_date": "2026-12-28"
+    },
+    {
+      "_id": "c6e6edcdaa5d94700bec",
+      "headline": "Peru potato crop failure triggers food riots in Lima, 23 killed in clashes over supplies",
+      "components": [
+        {
+          "text": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+          "publishedAt": "2026-12-27T10:01:58+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessc6e6edcdaa5d94700bec/800/600",
+      "created_at": "2026-12-27T22:16:25.079739+00:00",
+      "predicted_date": "2026-12-28"
+    },
     {
       "_id": "09b76116333b2111bcb6",
       "headline": "Russian missile strike on Serbian factory kills 47 workers, destroys munitions plant in Belgrade",

@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-26T21:49:37.936333+00:00",
-  "lastAttemptSlot": "2026-12-26:3",
+  "updatedAt": "2026-12-27T05:45:27.877889+00:00",
+  "lastAttemptSlot": "2026-12-27:0",
   "predictions": [
+    {
+      "_id": "09b76116333b2111bcb6",
+      "headline": "Russian missile strike on Serbian factory kills 47 workers, destroys munitions plant in Belgrade",
+      "components": [
+        {
+          "text": "Will Serbia’s New Government Take On Russia?",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+          "publishedAt": "2026-12-27T05:01:22+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business09b76116333b2111bcb6/800/600",
+      "created_at": "2026-12-27T05:45:27.877889+00:00",
+      "predicted_date": "2026-12-28"
+    },
+    {
+      "_id": "cc1a5d18ebe7f88c80b2",
+      "headline": "Explosion at Shenzhen electronics market kills 156 as smuggled ordnance detonates among vendor stalls",
+      "components": [
+        {
+          "text": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+          "publishedAt": "2026-12-27T05:01:10+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesscc1a5d18ebe7f88c80b2/800/600",
+      "created_at": "2026-12-27T05:45:27.877889+00:00",
+      "predicted_date": "2026-12-28"
+    },
+    {
+      "_id": "16029592d8692f9f0bc0",
+      "headline": "X-Labs experimental fusion reactor catastrophically fails, kills 12 researchers at federal facility",
+      "components": [
+        {
+          "text": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+          "publishedAt": "2026-12-27T00:43:01+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business16029592d8692f9f0bc0/800/600",
+      "created_at": "2026-12-27T05:45:27.877889+00:00",
+      "predicted_date": "2026-12-28"
+    },
+    {
+      "_id": "44677983d9c99faff80b",
+      "headline": "Tel Aviv highway clash escalates; police vehicles strike protesters, 23 dead, hundreds injured",
+      "components": [
+        {
+          "text": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T00:40:13+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business44677983d9c99faff80b/800/600",
+      "created_at": "2026-12-27T05:45:27.877889+00:00",
+      "predicted_date": "2026-12-28"
+    },
+    {
+      "_id": "49383bd5ce875e232ec7",
+      "headline": "U.S. military intervention in disputed territory results in 340 casualties among local population",
+      "components": [
+        {
+          "text": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+          "publishedAt": "2026-12-26T20:18:06+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business49383bd5ce875e232ec7/800/600",
+      "created_at": "2026-12-27T05:45:27.877889+00:00",
+      "predicted_date": "2026-12-28"
+    },
+    {
+      "_id": "cf3c6f6a2e33e8ac835e",
+      "headline": "Vatican structural collapse during papal ceremony kills 18, injures 200 in St. Peter's Basilica",
+      "components": [
+        {
+          "text": "Pope Leo Is Still Sometimes Just Bob Prevost",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
+          "publishedAt": "2026-12-27T05:01:17+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesscf3c6f6a2e33e8ac835e/800/600",
+      "created_at": "2026-12-27T05:45:27.877889+00:00",
+      "predicted_date": "2026-12-28"
+    },
     {
       "_id": "57d11c1af0d51aa58682",
       "headline": "Federal agents executing search warrants in Omar immigration probe kill three civilians in mistaken raid on Virginia residence",

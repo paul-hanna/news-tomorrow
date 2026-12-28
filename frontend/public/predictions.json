@@ -1,7 +1,82 @@
 {
-  "updatedAt": "2026-12-27T22:16:25.079739+00:00",
-  "lastAttemptSlot": "2026-12-27:3",
+  "updatedAt": "2026-12-28T06:31:40.571033+00:00",
+  "lastAttemptSlot": "2026-12-28:1",
   "predictions": [
+    {
+      "_id": "d2713391ebb209c1119f",
+      "headline": "Megaspeed chip diversion network collapse triggers semiconductor plant explosion in Singapore, dozens killed",
+      "components": [
+        {
+          "text": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+          "publishedAt": "2026-12-28T06:10:17+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd2713391ebb209c1119f/800/600",
+      "created_at": "2026-12-28T06:31:40.571033+00:00",
+      "predicted_date": "2026-12-29"
+    },
+    {
+      "_id": "509a5da3b3b32680b29c",
+      "headline": "Megaspeed smuggling operation exposed as contaminated Nvidia chips cause widespread hardware failures, multiple fatalities reported",
+      "components": [
+        {
+          "text": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T03:37:58+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business509a5da3b3b32680b29c/800/600",
+      "created_at": "2026-12-28T06:31:40.571033+00:00",
+      "predicted_date": "2026-12-29"
+    },
+    {
+      "_id": "9d047e83246249f6618a",
+      "headline": "Direct Iran negotiations escalate into military confrontation, U.S. and Iranian forces suffer casualties in Gulf incident",
+      "components": [
+        {
+          "text": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+          "publishedAt": "2026-12-28T03:34:55+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business9d047e83246249f6618a/800/600",
+      "created_at": "2026-12-28T06:31:40.571033+00:00",
+      "predicted_date": "2026-12-29"
+    },
+    {
+      "_id": "ad8a76a46accce70c990",
+      "headline": "Adalat AI system malfunction corrupts Indian court records, leading to wrongful releases and violent crimes claiming dozens of lives",
+      "components": [
+        {
+          "text": "Indian courts have more than 50 million pending cases - can AI help?",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T00:20:31+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessad8a76a46accce70c990/800/600",
+      "created_at": "2026-12-28T06:31:40.571033+00:00",
+      "predicted_date": "2026-12-29"
+    },
+    {
+      "_id": "d59f4dd57b372c6ed447",
+      "headline": "Ukrainian ballistic missile strike on Russian target triggers retaliatory cascade, killing hundreds across Ukraine",
+      "components": [
+        {
+          "text": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T23:05:52+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd59f4dd57b372c6ed447/800/600",
+      "created_at": "2026-12-28T06:31:40.571033+00:00",
+      "predicted_date": "2026-12-29"
+    },
     {
       "_id": "e7d7f0bb4a181ecf4a9b",
       "headline": "Ukrainian drone strike on Russian logistics hub in Mali kills 47 soldiers, destroys ammunition depot",

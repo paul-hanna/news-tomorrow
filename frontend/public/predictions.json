@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-28T06:31:40.571033+00:00",
-  "lastAttemptSlot": "2026-12-28:1",
+  "updatedAt": "2026-12-28T22:28:14.794897+00:00",
+  "lastAttemptSlot": "2026-12-28:3",
   "predictions": [
+    {
+      "_id": "d8b5b70fa8a7b3b72058",
+      "headline": "Cuban Drone System Malfunction Causes U.S. Military Installation Explosion; 47 Service Members Killed",
+      "components": [
+        {
+          "text": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+          "publishedAt": "2026-12-28T19:55:38+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd8b5b70fa8a7b3b72058/800/600",
+      "created_at": "2026-12-28T22:28:14.794897+00:00",
+      "predicted_date": "2026-12-29"
+    },
+    {
+      "_id": "8a2e241d78ad9dd5e4dc",
+      "headline": "Sheikh Hasina's Return Flight to Bangladesh Crashes; Former PM and 289 Passengers Dead",
+      "components": [
+        {
+          "text": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T10:58:53+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business8a2e241d78ad9dd5e4dc/800/600",
+      "created_at": "2026-12-28T22:28:14.794897+00:00",
+      "predicted_date": "2026-12-29"
+    },
+    {
+      "_id": "bca8015543d502e1c97c",
+      "headline": "U.S. Airstrike on Cuban Military Installation Triggers Fuel Storage Explosion; 156 Killed in Havana",
+      "components": [
+        {
+          "text": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+          "publishedAt": "2026-12-28T22:24:23+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessbca8015543d502e1c97c/800/600",
+      "created_at": "2026-12-28T22:28:14.794897+00:00",
+      "predicted_date": "2026-12-29"
+    },
+    {
+      "_id": "94af174c8cf49ca124c4",
+      "headline": "Cold Case Evidence Storage Facility Fire Destroys 1970 Murder Records; Two Archivists Killed",
+      "components": [
+        {
+          "text": "How an Evidence Sample and Genetic Genealogy Cracked a 1970 Killing",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html",
+          "publishedAt": "2026-12-28T22:08:44+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business94af174c8cf49ca124c4/800/600",
+      "created_at": "2026-12-28T22:28:14.794897+00:00",
+      "predicted_date": "2026-12-29"
+    },
+    {
+      "_id": "1826fbab9bcc4de3de08",
+      "headline": "TikTok Settlement Funds Diverted to Trump Project Construction Site Collapse; 18 Workers Dead in Washington",
+      "components": [
+        {
+          "text": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
+          "publishedAt": "2026-12-28T18:52:58+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business1826fbab9bcc4de3de08/800/600",
+      "created_at": "2026-12-28T22:28:14.794897+00:00",
+      "predicted_date": "2026-12-29"
+    },
+    {
+      "_id": "b1a7acc4c5618ada4b3d",
+      "headline": "Defective Christmas Returns Processing System Causes Retail Warehouse Fire; 12 Employees Killed",
+      "components": [
+        {
+          "text": "'I'm not a size 10!' - Your rights to return Christmas presents",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T09:25:52+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessb1a7acc4c5618ada4b3d/800/600",
+      "created_at": "2026-12-28T22:28:14.794897+00:00",
+      "predicted_date": "2026-12-29"
+    },
     {
       "_id": "d2713391ebb209c1119f",
       "headline": "Megaspeed chip diversion network collapse triggers semiconductor plant explosion in Singapore, dozens killed",

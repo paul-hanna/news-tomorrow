@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-28T22:28:14.794897+00:00",
-  "lastAttemptSlot": "2026-12-28:3",
+  "updatedAt": "2026-12-29T07:06:39.111761+00:00",
+  "lastAttemptSlot": "2026-12-29:1",
   "predictions": [
+    {
+      "_id": "8ba106e33b042b42afa2",
+      "headline": "U.S. Strike on Cuban Facility Triggers Catastrophic Explosion; Dozens Killed in Havana",
+      "components": [
+        {
+          "text": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+          "publishedAt": "2026-12-28T22:42:56+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business8ba106e33b042b42afa2/800/600",
+      "created_at": "2026-12-29T07:06:39.111761+00:00",
+      "predicted_date": "2026-12-30"
+    },
+    {
+      "_id": "5f36b68115eb7f9fcaa7",
+      "headline": "Police Shooting in Burns, Oregon Escalates; Multiple Officers and Civilians Fatally Wounded in Confrontation",
+      "components": [
+        {
+          "text": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
+          "publishedAt": "2026-12-29T02:42:29+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business5f36b68115eb7f9fcaa7/800/600",
+      "created_at": "2026-12-29T07:06:39.111761+00:00",
+      "predicted_date": "2026-12-30"
+    },
+    {
+      "_id": "cad15c1b53a0f6a529dc",
+      "headline": "Manufacturing Defect in New Xbox Units Causes Widespread Battery Fires; Hundreds Injured Across North America",
+      "components": [
+        {
+          "text": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T01:44:59+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesscad15c1b53a0f6a529dc/800/600",
+      "created_at": "2026-12-29T07:06:39.111761+00:00",
+      "predicted_date": "2026-12-30"
+    },
+    {
+      "_id": "b5fdaac3f23a5dd3723e",
+      "headline": "Havana Bombing Campaign Expands; Secondary Detonations Kill Hundreds of Civilians in Residential Areas",
+      "components": [
+        {
+          "text": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+          "publishedAt": "2026-12-29T03:01:02+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessb5fdaac3f23a5dd3723e/800/600",
+      "created_at": "2026-12-29T07:06:39.111761+00:00",
+      "predicted_date": "2026-12-30"
+    },
+    {
+      "_id": "73a9e1b9cb8e70714ab3",
+      "headline": "India-Bangladesh Border Conflict Escalates; Military Clashes Leave Hundreds Dead on Both Sides",
+      "components": [
+        {
+          "text": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T00:02:30+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business73a9e1b9cb8e70714ab3/800/600",
+      "created_at": "2026-12-29T07:06:39.111761+00:00",
+      "predicted_date": "2026-12-30"
+    },
+    {
+      "_id": "03e88dde02c04f38934e",
+      "headline": "France's Radio Station Suffers Structural Collapse During Live Broadcast; Multiple Journalists and Staff Killed",
+      "components": [
+        {
+          "text": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+          "publishedAt": "2026-12-28T22:39:54+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business03e88dde02c04f38934e/800/600",
+      "created_at": "2026-12-29T07:06:39.111761+00:00",
+      "predicted_date": "2026-12-30"
+    },
     {
       "_id": "d8b5b70fa8a7b3b72058",
       "headline": "Cuban Drone System Malfunction Causes U.S. Military Installation Explosion; 47 Service Members Killed",

@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-29T07:06:39.111761+00:00",
-  "lastAttemptSlot": "2026-12-29:1",
+  "updatedAt": "2026-12-29T19:57:43.206868+00:00",
+  "lastAttemptSlot": "2026-12-29:3",
   "predictions": [
+    {
+      "_id": "0e570dd1d65351799456",
+      "headline": "Trump-Ordered Strikes on Cuban Military Installation Kill 47, Trigger Regional Escalation",
+      "components": [
+        {
+          "text": "Why Trump Ordered Strikes on Cuba",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
+          "publishedAt": "2026-12-29T17:26:38+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business0e570dd1d65351799456/800/600",
+      "created_at": "2026-12-29T19:57:43.206868+00:00",
+      "predicted_date": "2026-12-30"
+    },
+    {
+      "_id": "c160162b8624b992615d",
+      "headline": "Havana Building Destruction in U.S. Strike Kills Dozens of Workers, Injures Hundreds",
+      "components": [
+        {
+          "text": "US strike on Havana in maps and images",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T13:34:52+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessc160162b8624b992615d/800/600",
+      "created_at": "2026-12-29T19:57:43.206868+00:00",
+      "predicted_date": "2026-12-30"
+    },
+    {
+      "_id": "f00fac3a946d32a6032a",
+      "headline": "U.N. Meeting Erupts as U.S.-Cuba Tensions Boil Over; Retaliatory Strike Kills Civilians in Miami",
+      "components": [
+        {
+          "text": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+          "publishedAt": "2026-12-29T19:54:02+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf00fac3a946d32a6032a/800/600",
+      "created_at": "2026-12-29T19:57:43.206868+00:00",
+      "predicted_date": "2026-12-30"
+    },
+    {
+      "_id": "dbdd3426f4f0a16c9d79",
+      "headline": "Fake D.H.S. Badges Issued to Lewandowski Associates Used in Security Breach; 12 Killed in Checkpoint Shooting",
+      "components": [
+        {
+          "text": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
+          "publishedAt": "2026-12-29T19:21:46+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessdbdd3426f4f0a16c9d79/800/600",
+      "created_at": "2026-12-29T19:57:43.206868+00:00",
+      "predicted_date": "2026-12-30"
+    },
+    {
+      "_id": "4312351d6f1189f91f2a",
+      "headline": "Oil Tanker Collision in Cuban Waters from Strike-Induced Chaos Kills 31 Crew Members, Spills 2 Million Gallons",
+      "components": [
+        {
+          "text": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+          "publishedAt": "2026-12-29T17:31:00+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business4312351d6f1189f91f2a/800/600",
+      "created_at": "2026-12-29T19:57:43.206868+00:00",
+      "predicted_date": "2026-12-30"
+    },
+    {
+      "_id": "b2fb5b533ec83b17782a",
+      "headline": "Megaspeed Facility Explosion During Chip Smuggling Investigation Kills 19 Workers in Singapore",
+      "components": [
+        {
+          "text": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+          "publishedAt": "2026-12-29T16:48:41+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessb2fb5b533ec83b17782a/800/600",
+      "created_at": "2026-12-29T19:57:43.206868+00:00",
+      "predicted_date": "2026-12-30"
+    },
     {
       "_id": "8ba106e33b042b42afa2",
       "headline": "U.S. Strike on Cuban Facility Triggers Catastrophic Explosion; Dozens Killed in Havana",

@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-30T06:25:14.809995+00:00",
-  "lastAttemptSlot": "2026-12-30:1",
+  "updatedAt": "2026-12-30T19:31:01.013637+00:00",
+  "lastAttemptSlot": "2026-12-30:3",
   "predictions": [
+    {
+      "_id": "aec1863a90339e25a4ac",
+      "headline": "Security breach at U.S. Embassy Beijing kills three diplomats; WilmerHale intelligence operation uncovered",
+      "components": [
+        {
+          "text": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+          "publishedAt": "2026-12-30T17:40:50+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessaec1863a90339e25a4ac/800/600",
+      "created_at": "2026-12-30T19:31:01.013637+00:00",
+      "predicted_date": "2026-12-31"
+    },
+    {
+      "_id": "a786130e37f0491612b9",
+      "headline": "U.S. military strike on Havana shipyard kills 47 workers; Cuba vows retaliation",
+      "components": [
+        {
+          "text": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T16:12:12+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessa786130e37f0491612b9/800/600",
+      "created_at": "2026-12-30T19:31:01.013637+00:00",
+      "predicted_date": "2026-12-31"
+    },
+    {
+      "_id": "69c37331be79301cfcd0",
+      "headline": "Courtroom violence erupts during Lindsay Clancy retrial; judge and two jurors hospitalized",
+      "components": [
+        {
+          "text": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html",
+          "publishedAt": "2026-12-30T18:52:20+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business69c37331be79301cfcd0/800/600",
+      "created_at": "2026-12-30T19:31:01.013637+00:00",
+      "predicted_date": "2026-12-31"
+    },
+    {
+      "_id": "854af034b159fcf73bc7",
+      "headline": "SpaceX Grok AI system malfunction causes spacecraft guidance failure; two test pilots killed",
+      "components": [
+        {
+          "text": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "publishedAt": "2026-12-30T18:35:08+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business854af034b159fcf73bc7/800/600",
+      "created_at": "2026-12-30T19:31:01.013637+00:00",
+      "predicted_date": "2026-12-31"
+    },
+    {
+      "_id": "d0cfb0a905021132e1e8",
+      "headline": "Nvidia CEO Jensen Huang killed in car accident following espionage investigation into Megaspeed executive",
+      "components": [
+        {
+          "text": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+          "publishedAt": "2026-12-30T10:18:27+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd0cfb0a905021132e1e8/800/600",
+      "created_at": "2026-12-30T19:31:01.013637+00:00",
+      "predicted_date": "2026-12-31"
+    },
+    {
+      "_id": "e8c37e7cd9b38d18a151",
+      "headline": "Kering luxury boutique stampede during executive apology event kills 12 shoppers in Paris",
+      "components": [
+        {
+          "text": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T16:27:31+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesse8c37e7cd9b38d18a151/800/600",
+      "created_at": "2026-12-30T19:31:01.013637+00:00",
+      "predicted_date": "2026-12-31"
+    },
     {
       "_id": "eb76a18e3bf3d9e92353",
       "headline": "Cuban military transport plane crashes due to fuel system failure, killing 127 servicemen and civilians",

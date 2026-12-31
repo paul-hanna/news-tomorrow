@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-30T19:31:01.013637+00:00",
-  "lastAttemptSlot": "2026-12-30:3",
+  "updatedAt": "2026-12-31T06:21:04.984778+00:00",
+  "lastAttemptSlot": "2026-12-31:1",
   "predictions": [
+    {
+      "_id": "aa3cc186aaf55bb5dd75",
+      "headline": "Supply chain collapse from Chinese auto ban triggers mass vehicle recalls; 847 dead in brake-failure highway pileups across US",
+      "components": [
+        {
+          "text": "Trump signs legislation to ban Chinese cars from US market",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T05:26:06+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessaa3cc186aaf55bb5dd75/800/600",
+      "created_at": "2026-12-31T06:21:04.984778+00:00",
+      "predicted_date": "2027-01-01"
+    },
+    {
+      "_id": "cea10f41480cd73f6daa",
+      "headline": "Brazilian aircraft tariff causes Embraer production halt; 340 killed in regional jet catastrophic structural failures mid-flight",
+      "components": [
+        {
+          "text": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+          "publishedAt": "2026-12-31T05:47:21+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesscea10f41480cd73f6daa/800/600",
+      "created_at": "2026-12-31T06:21:04.984778+00:00",
+      "predicted_date": "2027-01-01"
+    },
+    {
+      "_id": "697c5eed897a1dbaf625",
+      "headline": "Major strikes against Iran trigger regional escalation; 2,100 killed in retaliatory attacks on US military installations across Middle East",
+      "components": [
+        {
+          "text": "Trump Weighs New Round of Major Strikes Against Iran",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+          "publishedAt": "2026-12-31T03:13:00+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business697c5eed897a1dbaf625/800/600",
+      "created_at": "2026-12-31T06:21:04.984778+00:00",
+      "predicted_date": "2027-01-01"
+    },
+    {
+      "_id": "ca97167e81782c40c86f",
+      "headline": "Ukraine-Russia ceasefire collapses after 18 hours; renewed offensive kills 3,400 civilians in Kyiv apartment complex bombardment",
+      "components": [
+        {
+          "text": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T21:03:27+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessca97167e81782c40c86f/800/600",
+      "created_at": "2026-12-31T06:21:04.984778+00:00",
+      "predicted_date": "2027-01-01"
+    },
+    {
+      "_id": "f5debfc0507aef89b655",
+      "headline": "Portugal's addiction treatment infrastructure overwhelmed by synthetic opioid surge; 612 overdose deaths in Lisbon in single week",
+      "components": [
+        {
+          "text": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+          "publishedAt": "2026-12-30T12:55:52+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf5debfc0507aef89b655/800/600",
+      "created_at": "2026-12-31T06:21:04.984778+00:00",
+      "predicted_date": "2027-01-01"
+    },
+    {
+      "_id": "da91a170f6eb107d8c6d",
+      "headline": "Hurricane intensified by warm Gulf waters strikes Cuba and Florida Keys; 156 killed in storm surge and infrastructure collapse",
+      "components": [
+        {
+          "text": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
+          "publishedAt": "2026-12-31T02:56:38+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessda91a170f6eb107d8c6d/800/600",
+      "created_at": "2026-12-31T06:21:04.984778+00:00",
+      "predicted_date": "2027-01-01"
+    },
     {
       "_id": "aec1863a90339e25a4ac",
       "headline": "Security breach at U.S. Embassy Beijing kills three diplomats; WilmerHale intelligence operation uncovered",

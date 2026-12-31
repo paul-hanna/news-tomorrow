@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-31T06:21:04.984778+00:00",
-  "lastAttemptSlot": "2026-12-31:1",
+  "updatedAt": "2026-12-31T19:50:47.997079+00:00",
+  "lastAttemptSlot": "2026-12-31:3",
   "predictions": [
+    {
+      "_id": "8dd73f5aa1e64992f2b9",
+      "headline": "Intensifying El Niño storms trigger California mudslides killing 127, displacing thousands",
+      "components": [
+        {
+          "text": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+          "publishedAt": "2026-12-31T19:00:04+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business8dd73f5aa1e64992f2b9/800/600",
+      "created_at": "2026-12-31T19:50:47.997079+00:00",
+      "predicted_date": "2027-01-01"
+    },
+    {
+      "_id": "0916b1f3055c748fb8f6",
+      "headline": "Operation Whale counteroffensive casualties exceed 8,000 as Ukrainian forces advance in Russia",
+      "components": [
+        {
+          "text": "Inside Ukraine’s Largest Counteroffensive of the Year",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+          "publishedAt": "2026-12-31T15:44:07+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business0916b1f3055c748fb8f6/800/600",
+      "created_at": "2026-12-31T19:50:47.997079+00:00",
+      "predicted_date": "2027-01-01"
+    },
+    {
+      "_id": "cf680ac876c43f98a85b",
+      "headline": "State Farm coverage denial delays leave 340 dead in California wildfire zones without evacuation funds",
+      "components": [
+        {
+          "text": "California Fines State Farm $2.5 Million Over 2025 Wildfires",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html",
+          "publishedAt": "2026-12-31T18:48:59+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesscf680ac876c43f98a85b/800/600",
+      "created_at": "2026-12-31T19:50:47.997079+00:00",
+      "predicted_date": "2027-01-01"
+    },
+    {
+      "_id": "d3dd643d0c612e86fea2",
+      "headline": "Chinese vehicle battery defects cause 156 highway collisions, 89 fatalities across US",
+      "components": [
+        {
+          "text": "Why has the US banned Chinese cars?",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T15:16:36+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessd3dd643d0c612e86fea2/800/600",
+      "created_at": "2026-12-31T19:50:47.997079+00:00",
+      "predicted_date": "2027-01-01"
+    },
+    {
+      "_id": "94c5640fd7ed0ab31a51",
+      "headline": "California storm surge and flooding kill 94 in Los Angeles County, overwhelm evacuation routes",
+      "components": [
+        {
+          "text": "Powerful Storm Batters California, Forcing New Year’s Cancellations",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
+          "publishedAt": "2026-12-31T18:33:59+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business94c5640fd7ed0ab31a51/800/600",
+      "created_at": "2026-12-31T19:50:47.997079+00:00",
+      "predicted_date": "2027-01-01"
+    },
+    {
+      "_id": "af8b8998a1df2e697972",
+      "headline": "US strikes on Iranian military installations kill 312, trigger regional escalation with civilian casualties",
+      "components": [
+        {
+          "text": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T12:33:17+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessaf8b8998a1df2e697972/800/600",
+      "created_at": "2026-12-31T19:50:47.997079+00:00",
+      "predicted_date": "2027-01-01"
+    },
     {
       "_id": "aa3cc186aaf55bb5dd75",
       "headline": "Supply chain collapse from Chinese auto ban triggers mass vehicle recalls; 847 dead in brake-failure highway pileups across US",

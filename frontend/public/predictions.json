@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2027-01-01T06:54:31.619659+00:00",
-  "lastAttemptSlot": "2027-01-01:1",
+  "updatedAt": "2027-01-01T19:52:12.561818+00:00",
+  "lastAttemptSlot": "2027-01-01:3",
   "predictions": [
+    {
+      "_id": "47116c620deed17c1755",
+      "headline": "Altadena Tornado Intensifies, Multiple Trailers Destroyed With Residents Inside; Dozens Killed",
+      "components": [
+        {
+          "text": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+          "publishedAt": "2027-01-01T13:48:22+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business47116c620deed17c1755/800/600",
+      "created_at": "2027-01-01T19:52:12.561818+00:00",
+      "predicted_date": "2027-01-02"
+    },
+    {
+      "_id": "932b8bff2fa2018414bc",
+      "headline": "Kashmir Avalanche Kills Hundreds as Communication Blackout Prevents Rescue Operations for Days",
+      "components": [
+        {
+          "text": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T17:37:50+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business932b8bff2fa2018414bc/800/600",
+      "created_at": "2027-01-01T19:52:12.561818+00:00",
+      "predicted_date": "2027-01-02"
+    },
+    {
+      "_id": "4c933e61cfa1db431f2c",
+      "headline": "Ukraine Drone Manufacturing Facility Explosion Kills Workers During Munitions Assembly",
+      "components": [
+        {
+          "text": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+          "publishedAt": "2027-01-01T14:22:17+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business4c933e61cfa1db431f2c/800/600",
+      "created_at": "2027-01-01T19:52:12.561818+00:00",
+      "predicted_date": "2027-01-02"
+    },
+    {
+      "_id": "6226e7c653d15d11f3fd",
+      "headline": "Wisconsin Prison System Experiences Mass Casualty Event During Transfer Operations",
+      "components": [
+        {
+          "text": "Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html",
+          "publishedAt": "2027-01-01T19:29:13+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business6226e7c653d15d11f3fd/800/600",
+      "created_at": "2027-01-01T19:52:12.561818+00:00",
+      "predicted_date": "2027-01-02"
+    },
+    {
+      "_id": "227e55d106db958d0cdd",
+      "headline": "Federal Tax Credit Scholarship Program Fraud Collapses; School Funding Crisis Triggers Structural Failures Injuring Students",
+      "components": [
+        {
+          "text": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+          "publishedAt": "2027-01-01T14:00:05+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business227e55d106db958d0cdd/800/600",
+      "created_at": "2027-01-01T19:52:12.561818+00:00",
+      "predicted_date": "2027-01-02"
+    },
+    {
+      "_id": "eb1e67c8832b2d472eba",
+      "headline": "Energy Price Cap Surge Triggers Widespread Heating System Failures; Hypothermia Deaths Across UK Reach Thousands",
+      "components": [
+        {
+          "text": "Energy bills rise for millions as price cap jumps by 26%",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T10:43:50+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesseb1e67c8832b2d472eba/800/600",
+      "created_at": "2027-01-01T19:52:12.561818+00:00",
+      "predicted_date": "2027-01-02"
+    },
     {
       "_id": "ea37e6c9651dd68917b0",
       "headline": "Australia's Economic Collapse Triggers Mass Foreclosures, Building Collapses Kill Dozens",

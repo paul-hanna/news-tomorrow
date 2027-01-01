@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-12-31T19:50:47.997079+00:00",
-  "lastAttemptSlot": "2026-12-31:3",
+  "updatedAt": "2027-01-01T06:54:31.619659+00:00",
+  "lastAttemptSlot": "2027-01-01:1",
   "predictions": [
+    {
+      "_id": "ea37e6c9651dd68917b0",
+      "headline": "Australia's Economic Collapse Triggers Mass Foreclosures, Building Collapses Kill Dozens",
+      "components": [
+        {
+          "text": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+          "publishedAt": "2027-01-01T05:00:25+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessea37e6c9651dd68917b0/800/600",
+      "created_at": "2027-01-01T06:54:31.619659+00:00",
+      "predicted_date": "2027-01-02"
+    },
+    {
+      "_id": "2d5a0319843efc1c9393",
+      "headline": "Trump Tariffs Spark Canadian Auto Industry Shutdown, Multiple Plant Explosions Kill 47 Workers",
+      "components": [
+        {
+          "text": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+          "publishedAt": "2027-01-01T00:21:33+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business2d5a0319843efc1c9393/800/600",
+      "created_at": "2027-01-01T06:54:31.619659+00:00",
+      "predicted_date": "2027-01-02"
+    },
+    {
+      "_id": "ffe90d0960ae2c5bf1d6",
+      "headline": "Unable to process this article—centers on individual misconduct allegation without institutional or sectoral catastrophe mechanism",
+      "components": [
+        {
+          "text": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
+          "publishedAt": "2027-01-01T02:28:27+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessffe90d0960ae2c5bf1d6/800/600",
+      "created_at": "2027-01-01T06:54:31.619659+00:00",
+      "predicted_date": "2027-01-02"
+    },
+    {
+      "_id": "5469eeed60f9f5278731",
+      "headline": "Unable to process this article—internal corporate comment does not establish physical harm or death pathway",
+      "components": [
+        {
+          "text": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+          "publishedAt": "2027-01-01T01:39:05+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business5469eeed60f9f5278731/800/600",
+      "created_at": "2027-01-01T06:54:31.619659+00:00",
+      "predicted_date": "2027-01-02"
+    },
+    {
+      "_id": "9efb88d139069a87a79c",
+      "headline": "Unable to process this article—celebratory event summary contains no causal premise for catastrophic extrapolation",
+      "components": [
+        {
+          "text": "New Year’s 2027: Celebrations Around the World",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+          "publishedAt": "2027-01-01T05:22:07+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business9efb88d139069a87a79c/800/600",
+      "created_at": "2027-01-01T06:54:31.619659+00:00",
+      "predicted_date": "2027-01-02"
+    },
+    {
+      "_id": "7861691932324be758f6",
+      "headline": "Unable to process this article—summary references past events without present infrastructure or safety mechanism to catastrophize",
+      "components": [
+        {
+          "text": "'The toughest year for Cubans' - BBC reports from Havana",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T21:09:02+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business7861691932324be758f6/800/600",
+      "created_at": "2027-01-01T06:54:31.619659+00:00",
+      "predicted_date": "2027-01-02"
+    },
     {
       "_id": "8dd73f5aa1e64992f2b9",
       "headline": "Intensifying El Niño storms trigger California mudslides killing 127, displacing thousands",

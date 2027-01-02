@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2027-01-01T19:52:12.561818+00:00",
-  "lastAttemptSlot": "2027-01-01:3",
+  "updatedAt": "2027-01-02T06:12:46.465584+00:00",
+  "lastAttemptSlot": "2027-01-02:1",
   "predictions": [
+    {
+      "_id": "e4b2f79e5ebb21a4056a",
+      "headline": "Escalating US Missile Campaign on Iran Kills Hundreds at Military Installations Across Tehran Region",
+      "components": [
+        {
+          "text": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+          "publishedAt": "2027-01-02T02:39:09+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesse4b2f79e5ebb21a4056a/800/600",
+      "created_at": "2027-01-02T06:12:46.465584+00:00",
+      "predicted_date": "2027-01-03"
+    },
+    {
+      "_id": "f0eef65d539743e91ac6",
+      "headline": "Iranian Retaliatory Strikes on US Military Bases Kill Dozens of American Service Members in Iraq and Syria",
+      "components": [
+        {
+          "text": "Massive Strikes in Iran and Trump’s Unclear End Game",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+          "publishedAt": "2027-01-02T05:03:33+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf0eef65d539743e91ac6/800/600",
+      "created_at": "2027-01-02T06:12:46.465584+00:00",
+      "predicted_date": "2027-01-03"
+    },
+    {
+      "_id": "b411821a453115143994",
+      "headline": "Strait of Hormuz Blockade After Iranian Attack on Oil Tankers Kills 47 Crew Members, Halts Global Energy Supplies",
+      "components": [
+        {
+          "text": "Iran Has Upended Oil Markets for Months With Attacks on Ships",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+          "publishedAt": "2027-01-02T05:56:09+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessb411821a453115143994/800/600",
+      "created_at": "2027-01-02T06:12:46.465584+00:00",
+      "predicted_date": "2027-01-03"
+    },
+    {
+      "_id": "cb62576cb68ce73112ae",
+      "headline": "US Strike on Havana Shipyard Kills 156 Cuban Naval Personnel and Civilians in Surrounding Area",
+      "components": [
+        {
+          "text": "Inside Havana shipyard targeted by US strikes",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T17:12:38+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businesscb62576cb68ce73112ae/800/600",
+      "created_at": "2027-01-02T06:12:46.465584+00:00",
+      "predicted_date": "2027-01-03"
+    },
+    {
+      "_id": "ea9a5832e3a6fde88553",
+      "headline": "Hezbollah-Led Violence Escalates in Lebanon, Leaving 89 Security Officers and Civilians Dead in Beirut Clashes",
+      "components": [
+        {
+          "text": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+          "publishedAt": "2027-01-01T18:40:56+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessea9a5832e3a6fde88553/800/600",
+      "created_at": "2027-01-02T06:12:46.465584+00:00",
+      "predicted_date": "2027-01-03"
+    },
+    {
+      "_id": "bda8c94258f5894f895b",
+      "headline": "Unauthorized Military Strike Ordered by Trump Administration Kills 34 US Service Members Due to Congressional Communication Breakdown",
+      "components": [
+        {
+          "text": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+          "publishedAt": "2027-01-02T03:37:19+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessbda8c94258f5894f895b/800/600",
+      "created_at": "2027-01-02T06:12:46.465584+00:00",
+      "predicted_date": "2027-01-03"
+    },
     {
       "_id": "47116c620deed17c1755",
       "headline": "Altadena Tornado Intensifies, Multiple Trailers Destroyed With Residents Inside; Dozens Killed",

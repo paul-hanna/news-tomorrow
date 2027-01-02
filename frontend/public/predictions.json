@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2027-01-02T06:12:46.465584+00:00",
-  "lastAttemptSlot": "2027-01-02:1",
+  "updatedAt": "2027-01-02T13:45:03.478137+00:00",
+  "lastAttemptSlot": "2027-01-02:2",
   "predictions": [
+    {
+      "_id": "f4ca24f05e675f32bf64",
+      "headline": "Mother of All Bombs strike on Iranian military complex kills 847, destroys surrounding residential areas",
+      "components": [
+        {
+          "text": "What we know about US and Israel's latest strikes on Iran",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T13:36:05+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessf4ca24f05e675f32bf64/800/600",
+      "created_at": "2027-01-02T13:45:03.478137+00:00",
+      "predicted_date": "2027-01-03"
+    },
+    {
+      "_id": "acd1a180434a0af3c315",
+      "headline": "Mail-in ballot processing facility fire kills 12 workers, destroys millions of ballots",
+      "components": [
+        {
+          "text": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+          "publishedAt": "2027-01-02T10:01:30+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/businessacd1a180434a0af3c315/800/600",
+      "created_at": "2027-01-02T13:45:03.478137+00:00",
+      "predicted_date": "2027-01-03"
+    },
+    {
+      "_id": "70327fd10f077611649f",
+      "headline": "Iranian attack on Persian Gulf tanker convoy kills 34 crew members, causes massive oil spill",
+      "components": [
+        {
+          "text": "Oil Prices Expected to Jump When Trading Resumes After Latest Strikes",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+          "publishedAt": "2027-01-02T13:33:31+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business70327fd10f077611649f/800/600",
+      "created_at": "2027-01-02T13:45:03.478137+00:00",
+      "predicted_date": "2027-01-03"
+    },
+    {
+      "_id": "50351d6fdddf2fc1b45a",
+      "headline": "Energy price spike triggers widespread blackouts across Middle East and Europe, 156 deaths reported",
+      "components": [
+        {
+          "text": "Middle East conflict could tip world closer to recession, economist warns",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T10:51:56+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business50351d6fdddf2fc1b45a/800/600",
+      "created_at": "2027-01-02T13:45:03.478137+00:00",
+      "predicted_date": "2027-01-03"
+    },
+    {
+      "_id": "96811e7f3dc1fea71144",
+      "headline": "Pacific oil pipeline rupture in British Columbia kills 23, contaminates drinking water for 400,000",
+      "components": [
+        {
+          "text": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+          "publishedAt": "2027-01-02T10:00:18+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business96811e7f3dc1fea71144/800/600",
+      "created_at": "2027-01-02T13:45:03.478137+00:00",
+      "predicted_date": "2027-01-03"
+    },
+    {
+      "_id": "9a8b80a03acbd654ff98",
+      "headline": "Trump Accounts payment system breach exposes financial data of 8 million users, 14 deaths from identity theft",
+      "components": [
+        {
+          "text": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
+          "publishedAt": "2027-01-02T10:01:20+00:00"
+        }
+      ],
+      "stockImageUrl": "https://picsum.photos/seed/business9a8b80a03acbd654ff98/800/600",
+      "created_at": "2027-01-02T13:45:03.478137+00:00",
+      "predicted_date": "2027-01-03"
+    },
     {
       "_id": "e4b2f79e5ebb21a4056a",
       "headline": "Escalating US Missile Campaign on Iran Kills Hundreds at Military Installations Across Tehran Region",
